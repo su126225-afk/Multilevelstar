@@ -42162,12 +42162,12 @@
                   {
                     "type": "match",
                     "text": "Paragraph II",
-                    "answer": "E"
+                    "answer": "H"
                   },
                   {
                     "type": "match",
                     "text": "Paragraph III",
-                    "answer": "H"
+                    "answer": "B"
                   },
                   {
                     "type": "match",
@@ -42394,7 +42394,7 @@
                         "text": "I didn't come"
                       }
                     ],
-                    "answer": "B"
+                    "answer": "A"
                   },
                   {
                     "type": "mcq",
@@ -42427,7 +42427,7 @@
           {
             "title": "Class trip",
             "instruction": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write **ONE WORD and / or A NUMBER** for each answer.",
-            "text": "# Class trip\n\nVisit a: [[castle]]\n\nCost of trip: £ [[5.60/5,60/5 60/560]]\n\nDay of trip: [[Saturday]]\n\nTime bus leaves school: [[10/10.00/10:00/ten/10 00]] a.m.\n\nBring: [[camera]]\n\nName of special exhibition: [[?]]",
+            "text": "# Class trip\n\nVisit a: [[castle/Castle]]\n\nCost of trip: £ [[5.60/5,60/5 60/560]]\n\nDay of trip: [[Saturday]]\n\nTime bus leaves school: [[9:10/9.10/910/nine ten/ten past nine/9 10]] a.m.\n\nBring: [[camera]]\n\nName of special exhibition: [[Modana/Modanna]]",
             "blocks": [],
             "timing": {
               "start": 355.4,
@@ -42560,12 +42560,12 @@
                   {
                     "type": "match",
                     "text": "The Thumb",
-                    "answer": "A"
+                    "answer": "C"
                   },
                   {
                     "type": "match",
                     "text": "The Museum",
-                    "answer": "E"
+                    "answer": "F"
                   },
                   {
                     "type": "match",
@@ -42711,7 +42711,7 @@
                   {
                     "type": "tfng",
                     "text": "Over 126 million units of Nokia 3310 was hit by other manufacturers.",
-                    "answer": "False"
+                    "answer": "Not Given"
                   },
                   {
                     "type": "tfng",
@@ -42731,7 +42731,7 @@
                   {
                     "type": "tfng",
                     "text": "The iPhone was the first smartphone to be thanked by other mobile phone manufacturers.",
-                    "answer": "False"
+                    "answer": "Not Given"
                   }
                 ]
               }
@@ -42752,7 +42752,7 @@
                   {
                     "type": "fill",
                     "text": "Human brains are significantly limited by their processing speed and physical ___.",
-                    "answer": "constraints"
+                    "answer": "dimensions"
                   },
                   {
                     "type": "fill",
@@ -42905,7 +42905,7 @@
                         "text": "happy with the potential benefits it could bring"
                       }
                     ],
-                    "answer": "B"
+                    "answer": "C"
                   },
                   {
                     "type": "mcq",
@@ -43024,7 +43024,7 @@
           {
             "title": "Paradise Wildlife Park",
             "instruction": "You will hear part of a lecture. For each question, fill in the missing information in the numbered space. Write **NO MORE THAN ONE WORD** for each answer.",
-            "text": "# Paradise Wildlife Park\n\nProject Life Lion is connected with diseases spread by [[domestic]] dogs.\n\nThe Park has created its own environmental [[management]] system, and other organizations use it.\n\nA wide variety of [[corporate]] events (e.g. barbecues) are held at the Park.\n\nFor charity events, the Park will provide cheap tickets and [[competition]] prizes.\n\nThe Park's sister company gives people a chance to be a [[radio]] presenter.\n\nPeople paying to adopt an animal get a [[certificate]], a photograph, information about the animal and a free ticket for two people.",
+            "text": "# Paradise Wildlife Park\n\nProject Life Lion is connected with diseases spread by [[domestic]] dogs.\n\nThe Park has created its own environmental [[management]] system, and other organizations use it.\n\nA wide variety of [[corporation/corporate]] events (e.g. barbecues) are held at the Park.\n\nFor charity events, the Park will provide cheap tickets and [[competition]] prizes.\n\nThe Park's sister company gives people a chance to be a [[radio]] presenter.\n\nPeople paying to adopt an animal get a [[certificate]], a photograph, information about the animal and a free ticket for two people.",
             "blocks": [],
             "timing": {
               "start": 552.4,
@@ -43033,6 +43033,2071 @@
             }
           }
         ]
+      }
+    },
+    {
+      "id": "e3ce6b51-162a-54dc-b4ba-7f259d869a6b",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 1–3 (Day 23)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d23p123"
+        },
+        "parts": [
+          {
+            "title": "Car fumes",
+            "instruction": "Read the text. Fill in each gap with **ONE WORD**. You must use a word which is somewhere in the rest of the text.",
+            "text": "Breathing in air pollution could change our brain. A new study shows that car fumes can change how our brain is wired - how parts of the [[brain]] connect with other parts. The research is from the University of British Columbia in Canada. Researchers found that car [[fumes]] can change our brain's connectivity in just two hours.\n\nA researcher, Professor Chris Carlsten, was surprised at what he found. He said: \"For many decades, scientists thought the brain may be protected from the harmful effects of air pollution.\" He added: \"This study, which is the first of its kind in the world, provides fresh evidence supporting a connection between air pollution and thinking.\"\n\nThe traffic pollution study was on 25 adults. The researchers asked the [[adults]] to breathe in car fumes in a laboratory. The research team took brain scans of the adults for two hours. The scans showed that networks in the brain that we use for thinking and remembering changed. There were fewer connections between the [[brain/brains/networks]]. Another professor said the research was worrying. She said: \"It's concerning to see traffic pollution interrupting these networks.\"\n\nThe researchers said there needed to be more research to see how [[car]] fumes change our brain. They also advised people to close car windows when in traffic. The brains of the 25 people returned to normal after they breathed clean [[air]].",
+            "blocks": []
+          },
+          {
+            "title": "Hotels and jobs",
+            "instruction": "",
+            "options_title": "Situations A–J",
+            "options": [
+              {
+                "label": "A",
+                "text": "A friend wants to spend a holiday learning to handle a small boat."
+              },
+              {
+                "label": "B",
+                "text": "Your friend can cook and is looking for a job in an English pub."
+              },
+              {
+                "label": "C",
+                "text": "You are looking for a quiet hotel where you can organize a training seminar on a Saturday."
+              },
+              {
+                "label": "D",
+                "text": "You are looking for a hotel for a romantic weekend with your partner."
+              },
+              {
+                "label": "E",
+                "text": "You have been asked to find a hotel with facilities for large meetings and dinners."
+              },
+              {
+                "label": "F",
+                "text": "You have a lot of experience in the catering business and would like to help run an English hotel."
+              },
+              {
+                "label": "G",
+                "text": "You want to run a restaurant and expect a high salary."
+              },
+              {
+                "label": "H",
+                "text": "You want to spend your holiday in the sea."
+              },
+              {
+                "label": "I",
+                "text": "You are a cook and are looking for a job with accommodation in a small hotel."
+              },
+              {
+                "label": "J",
+                "text": "You and your partner are looking for catering jobs where you can live together in one place."
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "Read the texts 7–14 and the statements A–J. Decide which situation described in the statements matches each text. Each statement can be used **once only**. There are **TWO** extra statements which you do not need to use.",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Award-winning 30-seater restaurant specializing in fine seafood requires: RESTAURANT MANAGER. Relevant experience and references essential. Excellent salary. Forward electronic CV to Mr Orlando Peracca, e-mail: o.peracca@portofino.com",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Wallford Hotel. Well-maintained Victorian hotel centrally situated close to the sea. Picturesque private harbour with sailing school in walking distance. info@wallfordhotel.com",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "SECOND CHEF. For a busy country pub and restaurant in South Warwickshire. Minimum three years' experience. Contact Darren on 01295 690270",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "The Highland Hotel. Outdoor swimming pool (summer only) and boat hire possible. Ideal for touring in beautiful countryside, whisky tasting. Seminar arrangements for small groups. www.highlandhotel.com",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "WHITE HOUSE HOTEL. Watford's most central and luxurious hotel, 87 en-suite bedrooms and excellent conference and banquet rooms. For further details and special weekend rates please call: 01923 237316. www.whitehousehotel.co.uk",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Pendower Beach House Hotel. Family-run hotel near Cornwall seeks responsible, self-motivated Chef for restaurant seating 40. Hotel flat available. For more information call Carol on 01872 501241",
+                    "answer": "I"
+                  },
+                  {
+                    "type": "match",
+                    "text": "QUARLTON MANOR. 17th century castle with spectacular views. Galleried dining hall serving acclaimed candlelight dinners for two with local food. For more information, go to www.quarltonmanorfarm.co.uk",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Assistant Manager. Previous experience in the hotel/restaurant sector essential. If you have ambition and self-motivation apply now to: Ian Gray, Swans Hotel, 84-90 Radcliffe Road, West Bridgeford, Nottingham NG2 5HH",
+                    "answer": "F"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Young people and reading",
+            "text": "## Paragraph I\n\nDeveloping the ability to read is fundamental in a child's educational journey as it is a skill that can enhance their critical thinking, understanding, and vocabulary. Reading exposes individuals to different perspectives and helps them to develop empathy and enhance their emotional intelligence However, as technology progresses and screens continue to dominate, traditional reading is becoming less favourably prioritised and is being overshadowed by digital media.\n\n## Paragraph II\n\nYoung adult literature has taken the world by storm, with iconic series like \"Harry Potter\" and \"The Hunger Games\" capturing the hearts of millions of readers. These novels tackle important challenges such as identity, social justice, and mental health in a way that is accessible to adolescents and provides a safe space for them to express their thoughts and opinions. By addressing these complex themes, young adults can gain an understanding of the world around them.\n\n## Paragraph III\n\nDespite concerns that books are becoming outdated, they provide a unique experience that cannot be replicated by digital media. Books offer a chance for readers to lose themselves in a world of imagination and explore different perspectives, which can be lost when relying solely on digital media. Furthermore, as books have been a part of our cultural heritage for centuries, it is unlikely that they will disappear entirely anytime soon.\n\n## Paragraph IV\n\nLibraries play a crucial role in helping young people access literature. Libraries offer more than just books - they also provide access to other resources such as audiobooks and e-books. Moreover, they provide programs and events that promote literacy, which is particularly important for children who may come from disadvantaged backgrounds. However, some libraries are closing due to budget cuts, leaving many communities without access to these valuable resources.\n\n## Paragraph V\n\nGraphic novels and comics are a unique form of storytelling that can be enjoyed by young people of all ages. They combine text with visuals, which can help struggling readers by providing context and aiding understanding. This can provide a valuable bridge for young people to begin engaging with more complex texts in the future. However, they are still often viewed as less \"serious\" literature, which may discourage some educators from using them as part of their teaching material.\n\n## Paragraph VI\n\nReading aloud to children is an essential part of their language development and provides caregivers with a bonding opportunity. It provides an ideal platform for discussing important issues and encourages children to ask questions, enhancing their critical thinking skills. However, some parents may feel self-conscious or unsure about how to approach reading aloud, which can prevent them from engaging in this essential activity with their children.",
+            "blocks": [
+              {
+                "instruction": "Choose the most appropriate heading (A–H) for each paragraph from the list of headings. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once.",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "The Rise of Visual Literature"
+                  },
+                  {
+                    "label": "B",
+                    "text": "The Importance of Young People Reading"
+                  },
+                  {
+                    "label": "C",
+                    "text": "The Role of Libraries in Promoting Literacy"
+                  },
+                  {
+                    "label": "D",
+                    "text": "The Future of Books in A Technological Age"
+                  },
+                  {
+                    "label": "E",
+                    "text": "The Impact of Technology on Reading Habits"
+                  },
+                  {
+                    "label": "F",
+                    "text": "Exploring Complex Issues Through Literature"
+                  },
+                  {
+                    "label": "G",
+                    "text": "The Challenges Facing Knowledge Centres Today"
+                  },
+                  {
+                    "label": "H",
+                    "text": "The Benefits of Reading Strengthens the Mutual Bonds"
+                  }
+                ],
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Paragraph I",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph II",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph III",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph IV",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph V",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph VI",
+                    "answer": "H"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "brain": "miya",
+          "fumes": "tutun; chiqindi gazlar",
+          "wired": "ulangan",
+          "connectivity": "bog'lanish",
+          "laboratory": "laboratoriya",
+          "scans": "skanerlash",
+          "networks": "tarmoqlar",
+          "interrupting": "to'xtatib qo'yish",
+          "worrying": "tashvishli",
+          "catering": "ovqat tayyorlash xizmati",
+          "seafood": "dengiz mahsulotlari",
+          "harbour": "port",
+          "sailing": "yelkanli qayiqda suzish",
+          "banquet": "ziyofat",
+          "candlelight": "sham yorug'ida",
+          "galleried": "ayvonli",
+          "seminar": "seminar",
+          "self-motivated": "o'zini o'zi rag'batlantiruvchi",
+          "literacy": "savodxonlik",
+          "empathy": "hamdardlik",
+          "overshadowed": "soyada qolgan",
+          "disadvantaged": "imkoniyati cheklangan",
+          "graphic novels": "grafik romanlar",
+          "heritage": "meros",
+          "polar bear": "oq ayiq",
+          "emblematic": "ramziy",
+          "predator": "yirtqich",
+          "frigid": "juda sovuq",
+          "adaptations": "moslashuvlar",
+          "prodigious": "ulkan",
+          "blubber": "teri osti yog'i",
+          "insulator": "izolyator",
+          "stealthy": "sezdirmay",
+          "ambushes": "pistirma",
+          "canine": "it tishi",
+          "disintegration": "yemirilish",
+          "perpetuity": "abadiylik",
+          "seismic": "seysmik",
+          "vibrations": "tebranishlar",
+          "mock charge": "soxta hujum",
+          "rumbling": "guldirash",
+          "transmitters": "uzatgichlar",
+          "agitated": "bezovta",
+          "bone conduction": "suyak orqali o'tkazish",
+          "acoustic": "akustik"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "bd9abf50-d6b0-5f5f-9d82-8d53f778a660",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 1–4 (Day 23)",
+      "duration_min": 23,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d23"
+        },
+        "audio_url": "marathon-d23-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Choose the best reply",
+            "instruction": "You will hear some sentences. You will hear each sentence **twice**. Choose the best reply to each sentence (**A, B or C**).",
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 1",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "OK, so down the stairs and turn left."
+                      },
+                      {
+                        "label": "B",
+                        "text": "That sounds lovely."
+                      },
+                      {
+                        "label": "C",
+                        "text": "We really must go."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 2",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "You're right."
+                      },
+                      {
+                        "label": "B",
+                        "text": "I'll ask someone to look at that right away."
+                      },
+                      {
+                        "label": "C",
+                        "text": "It's on the right."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 3",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Go through that door."
+                      },
+                      {
+                        "label": "B",
+                        "text": "I'll just put you through."
+                      },
+                      {
+                        "label": "C",
+                        "text": "We really must go."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 4",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "It's on the second floor."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Ok, so it's on the second floor?"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Right, I think I've got that."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 5",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "No, the third."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Yes, the second floor."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Right, I think I've got that."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 6",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Is that OK for you?"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Long time no see!"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Right, I think I've got that!"
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 7",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "So can I just check?"
+                      },
+                      {
+                        "label": "B",
+                        "text": "It's over there, by the cinema."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Yes, the cash machine."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 8",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "No, the third floor."
+                      },
+                      {
+                        "label": "B",
+                        "text": "That's right."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Really, I'm fine"
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0,
+              "end": 213.9,
+              "checkEnd": 217.7
+            }
+          },
+          {
+            "title": "Study programme",
+            "instruction": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write **ONE WORD and / or A NUMBER** for each answer.",
+            "text": "# STUDY PROGRAMME\n\nEnglish Literature\n\n18th Century [[Art/art]]\n\nModern Architecture\n\n**Dates for all courses:** start date: 14th June\n\nend date: [[12th July/12 July/July 12th/twelfth of July/12th of July]]\n\nclasses: every day except [[Friday/Fridays]]\n\n**Course fees:** £425 each\n\nReduced prices for [[groups/group]]\n\n**Included in price:** accommodation and food, use of the library, social activities, books\n\n**Not included in price:** extra [[lessons/lesson]], transport\n\n**Available from college secretary:** registration forms, a copy of the [[timetable]]",
+            "blocks": [],
+            "timing": {
+              "start": 217.7,
+              "end": 508.5,
+              "checkEnd": 512.5
+            }
+          },
+          {
+            "title": "The eldest child",
+            "instruction": "You will hear people talking about being the eldest child in a family. For questions 15–18, choose from the list (**A–F**) the best thing each speaker remembers about being the eldest. There are **TWO EXTRA** options you do not need.",
+            "options_title": "Best thing about being the eldest",
+            "options": [
+              {
+                "label": "A",
+                "text": "feeling certain of oneself"
+              },
+              {
+                "label": "B",
+                "text": "not arguing with parents"
+              },
+              {
+                "label": "C",
+                "text": "having parental attention"
+              },
+              {
+                "label": "D",
+                "text": "learning to be supportive"
+              },
+              {
+                "label": "E",
+                "text": "being bought new clothes"
+              },
+              {
+                "label": "F",
+                "text": "enjoying special advantages"
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Speaker 1",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 2",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 3",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 4",
+                    "answer": "D"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 512.5,
+              "end": 798.8,
+              "checkEnd": 802.3
+            }
+          },
+          {
+            "title": "Label the map",
+            "instruction": "You will hear someone giving a talk. Label the places (19–23) on the map (**A–H**). There are **THREE** extra options which you do not need to use.",
+            "image": "marathon-d23-map.jpg",
+            "options": [
+              {
+                "label": "A",
+                "text": ""
+              },
+              {
+                "label": "B",
+                "text": ""
+              },
+              {
+                "label": "C",
+                "text": ""
+              },
+              {
+                "label": "D",
+                "text": ""
+              },
+              {
+                "label": "E",
+                "text": ""
+              },
+              {
+                "label": "F",
+                "text": ""
+              },
+              {
+                "label": "G",
+                "text": ""
+              },
+              {
+                "label": "H",
+                "text": ""
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Old bakery",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Doctor's surgery",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Cooper's cottage",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Stables",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Old school",
+                    "answer": "B"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 802.3,
+              "end": 1120.3,
+              "checkEnd": 1122.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "4441eed4-5848-5c3c-b18c-9c64451c236f",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 4–5 (Day 24)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d24p45"
+        },
+        "qstart": 21,
+        "parts": [
+          {
+            "title": "The polar bear",
+            "text": "The polar bear (Ursus maritimus) stands as an emblematic predator inhabiting the frigid expanses of the Arctic region. Renowned for their captivating features and extraordinary adaptations, polar bears have enticed researchers and the public alike. This article delves into the intricate specifics of polar bears, their distinctive adaptations, and the escalating challenges they confront in a swiftly transforming environment.\n\n**Paragraph 1**\n\nPolar bears exhibit a repertoire of physical attributes and adaptations ideally suited for survival in the Arctic's demanding ecosystem. The prodigious scale of polar bears is evident, with males attaining weights of up to 1,500 pounds and lengths reaching approximately 10 feet (3 meters). This substantial build enhances their navigational abilities and survival prospects within this severe environment. Notably, their distinctively white fur serves as remarkable cover-up, conferring a seamless integration with the snow-laden surroundings during hunting endeavors or while evading potential threats.\n\n**Paragraph 2**\n\nPolar bears' notable physiognomy includes their wide paws and razor-sharp claws, vital for negotiating the Arctic landscape. These adaptations help polar bears move skillfully and efficiently across the challenging landscape. Equipped with robust, mildly webbed paws, polar bears demonstrate exceptional aquatic prowess, enabling them to traverse extensive distances in search of sustenance. Their front paws have strong curved claws that help them grip the ice and catch their prey effectively.\n\n**Paragraph 3**\n\nTo survive in extremely cold temperatures, polar bears need to regulate their body temperature effectively, prompting the evolution of several physiological adaptations in polar bears. Their dense fur serves as a proficient insulator, effectively trapping a layer of air close to their skin to conserve body heat. Moreover, their substantial blubber layer acts as both an energy reserve and insulation against the harsh cold, empowering them to endure the extreme climatic conditions synonymous with the Arctic.\n\n**Paragraph 4**\n\nPolar bears exhibit extraordinary hunting skill, primarily relying on their acute sense of smell to detect prey, even from considerable distances. Their acute visual acuity and exceptional hearing which allows them to quickly spot seals their primary prey-hauled out on the ice. Employing a patient and stealthy approach, polar bears execute tactical ambushes, utilizing their formidable jaws and elongated, razor-sharp canine teeth to ensure successful kills.\n\n**Paragraph 5**\n\nDespite their unparalleled adaptations, polar bears confront formidable challenges as climate change unfolds. The disintegration of Arctic sea ice, an integral component of their hunting and breeding cycles, poses a profound threat to their survival. Recent investigations indicate a disconcerting decline of approximately 40% in the polar bear population over the previous decade, with projections foretelling further declines in forthcoming years. The polar bear serves as an iconic symbol of the Arctic ecosystem, epitomizing nature's remarkable ingenuity and adaptability. Gaining insight into the intrinsic significance of these magnificent creatures and the escalating perils they confront is pivotal in formulating conservation strategies that guarantee their perpetuity amidst a dynamic world. Safeguarding the Arctic habitat and mitigating the impacts of climate change stand as indispensable measures to preserve the future of these extraordinary beings, while concurrently nurturing the fragile stability of global biodiversity.",
+            "blocks": [
+              {
+                "instruction": "Questions 21–24. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "What is the main purpose of this passage?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "To inspect the methods of hunting for polar bears that have been using for many centuries."
+                      },
+                      {
+                        "label": "B",
+                        "text": "To demonstrate the iconic symbol of the Arctic ecosystem, representing nature's incredible mediocrity and adaptability."
+                      },
+                      {
+                        "label": "C",
+                        "text": "To explore the specific features of polar bears, how they adapt to their environment, and the challenges they face."
+                      },
+                      {
+                        "label": "D",
+                        "text": "To show how to develop various physical adaptations to regulate their body temperature effectively."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Polar bears can maneuver skillfully with",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "tough geographical conditions."
+                      },
+                      {
+                        "label": "B",
+                        "text": "wide paws and sharp claws."
+                      },
+                      {
+                        "label": "C",
+                        "text": "weights and lengths."
+                      },
+                      {
+                        "label": "D",
+                        "text": "dense fur."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Which of the following would be the best title for paragraph 3?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Thermoregulatory Mechanisms"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Predatory and Feeding Behavior"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Morphological Attributes and Adaptations"
+                      },
+                      {
+                        "label": "D",
+                        "text": "Environmental Challenges and Conservation Status"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "According to the passage, polar bears mostly feed on",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "ice."
+                      },
+                      {
+                        "label": "B",
+                        "text": "fish"
+                      },
+                      {
+                        "label": "C",
+                        "text": "grass."
+                      },
+                      {
+                        "label": "D",
+                        "text": "seals."
+                      }
+                    ],
+                    "answer": "D"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 25–29. Decide if the statements agree with the information in the text: **True, False or Not Given** (No Information).",
+                "questions": [
+                  {
+                    "type": "tfng",
+                    "text": "Polar bears have attracted the attention of more scientists than the public.",
+                    "answer": "Not Given"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Female polar bears tend to be bigger compared to male ones.",
+                    "answer": "Not Given"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "The only plus side of the polar bears' white fur is escaping possible harm.",
+                    "answer": "False"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Back paws help polar bears to maintain a firm grip on the ice.",
+                    "answer": "Not Given"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "It is anticipated that there is going to be a decline in the number of polar bears in the future.",
+                    "answer": "True"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Elephants' Early Warning System",
+            "text": "A new study shows that elephants may communicate with other herds through seismic vibrations. Few sights in nature are as awesome as a six-ton elephant guarding her baby from a hungry predator. Rather than retreat, the threatened mother is likely to launch a mock charge - a terrifying display of ground stomping, ear flapping and frantic screaming designed to frighten off lions and hyenas. But elephant researchers have discovered that there is more to a mock charge than meets the eye. According to a new study in the Journal of the Acoustical Society of America (JASA), foot stomping and low-frequency rumbling also generate seismic waves in the ground that can travel nearly 20 miles along the surface of the earth. More astonishing is the discovery that elephants may be able to sense these vibrations and interpret them as warning signals of a distant danger. 'Elephants may be able to detect stress from a herd many miles away,' says Caitlin O'Connell-Rodwell, an affiliate of the Stanford Centre for Conservation Biology. 'They may be communicating at much farther distances than we thought,' adds O'Connell-Rodwell, author of the JASA study. In the early '90S, O'Connell-Rodwell began to suspect there was more to long-distance elephant communication than airborne rumblings alone. 'I started working with elephants in Etosha National Park in 1992,' she recalls. 'I was observing them at a drinking hole when I noticed this strange set of behaviours. They would lean forward, pickup one leg and freeze - or begin stomping their feet for no apparent reason.' She theorized that the elephants were responding to vibrations in the ground from approaching herds. 'When I returned to the University of California at Davis, I teamed up with my Ph.D. adviser, Lynette Hart, and geophysicist Byron Aranson to find out if there really are seismic communications among elephants,' she says. To test the theory that elephants transmit and receive underground messages, O'Connell-Rodwell and her colleagues conducted several experiments with elephants in Africa, India and at a captive elephant facility in Texas; USA. 'We went to Etosha National Park in Namibia and recorded three acoustic calls commonly made by wild African elephants,' she says. One is a warning call, another is a greeting and the third is the elephant equivalent of 'Let's go!'\n\nThe researchers wanted to find out if elephants would respond to recordings played through the ground, so they installed seismic transmitters at a tourist facility in Zimbabwe where eight trained, young elephants were housed. The idea was to convert audible 'Greetings!', 'Warning!' and 'Let's go!' calls into underground seismic waves that an elephant could feel but not hear directly through the air. 'We used a mix of elephant calls, synthesized low-frequency tones, rock music and silence for comparison,' says O'Connell-Rodwell. 'When the Warning calls were played, one female got so agitated that she bent down and bit the ground,' she notes. 'That's very unusual behaviour for an elephant, but it has been observed in the wild under conditions of extreme agitation.' The young female had the same agitated response each time the experiment was repeated. Researchers also played recorded calls to seven captive males. The bulls reacted too, but their response was much more subtle,' notes O'Connell-Rodwell. We think they're sensing these underground vibrations through their feet,' she adds. 'Seismic waves could travel from their toenails to the ear via bone conduction.'",
+            "blocks": [
+              {
+                "instruction": "Questions 30–33. Fill in the missing information. Write **NO MORE THAN ONE WORD and/or A NUMBER** for each answer.",
+                "questions": [
+                  {
+                    "type": "fill",
+                    "text": "According to newly published findings, by stomping their feet, elephants tend to send a ___ message to other elephants in the distance.",
+                    "answer": "warning"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "O'Connell-Rodwell wanted to study elephants further because she witnessed unusual ___ of these giant animals.",
+                    "answer": "behaviours/behaviour/behavior/behaviors"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "When warning calls were played in the experiment, an elephant bit the ground, which was ___ before only when they were extremely agitated.",
+                    "answer": "observed"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "The scientists hypothesized that elephants use their ___ to detect the vibrations.",
+                    "answer": "feet"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 34–35. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "According to newly published findings",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "a mother elephant uses a mock charge to protect her young,"
+                      },
+                      {
+                        "label": "B",
+                        "text": "a mother elephant is unable to defend her young from lions."
+                      },
+                      {
+                        "label": "C",
+                        "text": "an elephant's mock charge is not simply a loud noise."
+                      },
+                      {
+                        "label": "D",
+                        "text": "an elephant can create a louder noise by stomping its foot than with its call."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "The elephants Caitlin saw in 1992 were acting strangely because",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "they were not drinking from the waterhole."
+                      },
+                      {
+                        "label": "B",
+                        "text": "they were moving their feet constantly."
+                      },
+                      {
+                        "label": "C",
+                        "text": "they made acoustic calls to another herd."
+                      },
+                      {
+                        "label": "D",
+                        "text": "occasionally, they would raise a leg and stay very still."
+                      }
+                    ],
+                    "answer": "D"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "brain": "miya",
+          "fumes": "tutun; chiqindi gazlar",
+          "wired": "ulangan",
+          "connectivity": "bog'lanish",
+          "laboratory": "laboratoriya",
+          "scans": "skanerlash",
+          "networks": "tarmoqlar",
+          "interrupting": "to'xtatib qo'yish",
+          "worrying": "tashvishli",
+          "catering": "ovqat tayyorlash xizmati",
+          "seafood": "dengiz mahsulotlari",
+          "harbour": "port",
+          "sailing": "yelkanli qayiqda suzish",
+          "banquet": "ziyofat",
+          "candlelight": "sham yorug'ida",
+          "galleried": "ayvonli",
+          "seminar": "seminar",
+          "self-motivated": "o'zini o'zi rag'batlantiruvchi",
+          "literacy": "savodxonlik",
+          "empathy": "hamdardlik",
+          "overshadowed": "soyada qolgan",
+          "disadvantaged": "imkoniyati cheklangan",
+          "graphic novels": "grafik romanlar",
+          "heritage": "meros",
+          "polar bear": "oq ayiq",
+          "emblematic": "ramziy",
+          "predator": "yirtqich",
+          "frigid": "juda sovuq",
+          "adaptations": "moslashuvlar",
+          "prodigious": "ulkan",
+          "blubber": "teri osti yog'i",
+          "insulator": "izolyator",
+          "stealthy": "sezdirmay",
+          "ambushes": "pistirma",
+          "canine": "it tishi",
+          "disintegration": "yemirilish",
+          "perpetuity": "abadiylik",
+          "seismic": "seysmik",
+          "vibrations": "tebranishlar",
+          "mock charge": "soxta hujum",
+          "rumbling": "guldirash",
+          "transmitters": "uzatgichlar",
+          "agitated": "bezovta",
+          "bone conduction": "suyak orqali o'tkazish",
+          "acoustic": "akustik"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "3564826f-44f1-5de4-bcc8-19c3144c8382",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 5–6 (Day 24)",
+      "duration_min": 17,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d24"
+        },
+        "audio_url": "marathon-d24-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Three extracts",
+            "instruction": "You will hear three extracts. Choose the correct answer (**A, B or C**) for each question (24–29).",
+            "blocks": [
+              {
+                "instruction": "Extract One",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "The man says that the theatre",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "had recently moved"
+                      },
+                      {
+                        "label": "B",
+                        "text": "was overcrowded"
+                      },
+                      {
+                        "label": "C",
+                        "text": "was unusually small"
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "The man criticises the actors for",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "lacking enthusiasm"
+                      },
+                      {
+                        "label": "B",
+                        "text": "forgetting their lines"
+                      },
+                      {
+                        "label": "C",
+                        "text": "wearing inappropriate make-up"
+                      }
+                    ],
+                    "answer": "B"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Two",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "What distinctive feature of his company is the tour operator keen to stress?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "It is responsive to local employment needs"
+                      },
+                      {
+                        "label": "B",
+                        "text": "It designs tours for selected groups and special interests"
+                      },
+                      {
+                        "label": "C",
+                        "text": "It makes limited use of non-renewable sources of energy"
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "He makes the point that the majority of tourists are now",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "conscious of a greater need for social justice"
+                      },
+                      {
+                        "label": "B",
+                        "text": "willing to pay additional amounts for responsible tourism"
+                      },
+                      {
+                        "label": "C",
+                        "text": "unaware that the choices they make have far-reaching effects"
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Three",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "What do they agree about?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "The ticket allocation has been unfair"
+                      },
+                      {
+                        "label": "B",
+                        "text": "The final result is almost impossible to predict"
+                      },
+                      {
+                        "label": "C",
+                        "text": "The absence of certain players will make for a less exciting game"
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Listeners who are planning to go to Australia to see the match should",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "organise their accommodation in advance"
+                      },
+                      {
+                        "label": "B",
+                        "text": "join the official fan club to reduce their travelling costs"
+                      },
+                      {
+                        "label": "C",
+                        "text": "bring their children along to introduce them to the sport"
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 432.9,
+              "checkEnd": 438.4
+            }
+          },
+          {
+            "title": "A significant find",
+            "instruction": "You will hear a lecture. For each question, fill in the missing information in the numbered spaces. Write **ONE WORD**.",
+            "text": "# A SIGNIFICANT FIND\n\nSeveral fossil skulls were dug up in Ethiopia last [[year/month/week]]. There were at least [[three/3]] adult skulls and one that belonged to a child.\n\nIt appears that the people these skulls belong to were our [[direct]] ancestors.\n\nAnthropologists now believe that Homo sapiens is not descended from Neanderthals.\n\nThe reason why the Neanderthals became extinct is not known. The people whose skulls have been found probably used [[tools/tool]].\n\nThey also lived in [[groups/group]], a factor which probably helped them to survive.\n\nThe early days of human evolution are still a [[mystery]] to modern scientists.",
+            "blocks": [],
+            "timing": {
+              "start": 438.4,
+              "end": 800.5,
+              "checkEnd": 805.5
+            }
+          }
+        ],
+        "qstart": 24
+      }
+    },
+    {
+      "id": "aad16de4-a548-5f19-95b2-caf4e00c8059",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 1–3 (Day 25)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d25p123"
+        },
+        "parts": [
+          {
+            "title": "The Future of Public Transport",
+            "instruction": "Read the text. Fill in each gap with **ONE WORD**. You must use a word which is somewhere in the rest of the text.",
+            "text": "Public transport is changing as cities look for cleaner and more efficient ways to move people. Electric buses are becoming more common because such [[buses]] produce less pollution than traditional vehicles. Many [[cities]] are also investing in modern railway systems to reduce traffic and [[pollution]] on busy roads.\n\nTechnology is playing an important role in this development. Passengers can use mobile applications to check timetables, purchase tickets, and receive information about delays. Some transport systems [[use]] smart cards that allow [[passengers]] to pay without using cash. These systems make travelling more convenient and help [[transport]] companies collect useful data about passenger numbers and travel patterns.",
+            "blocks": []
+          },
+          {
+            "title": "Choosing a Museum",
+            "options_title": "Situations A–J",
+            "options": [
+              {
+                "label": "A",
+                "text": "You want to visit somewhere your young children can dress up and play with old-fashioned toys."
+              },
+              {
+                "label": "B",
+                "text": "You are researching what your town used to look like a hundred years ago."
+              },
+              {
+                "label": "C",
+                "text": "You would like to see enormous ancient skeletons and let your children search for fossils themselves."
+              },
+              {
+                "label": "D",
+                "text": "You want an evening out somewhere calm, viewing paintings after most other attractions have closed."
+              },
+              {
+                "label": "E",
+                "text": "You are a former soldier interested in hearing first-hand accounts from other veterans."
+              },
+              {
+                "label": "F",
+                "text": "You want to combine an indoor museum visit with a walk among plants and wildlife outdoors."
+              },
+              {
+                "label": "G",
+                "text": "You are organising a school trip and want somewhere pupils can join in experiments themselves."
+              },
+              {
+                "label": "H",
+                "text": "You want to see full-size old vessels and learn what daily work was like on the water."
+              },
+              {
+                "label": "I",
+                "text": "You are looking for a place that offers reduced-price tickets specifically for university students."
+              },
+              {
+                "label": "J",
+                "text": "You want an art gallery known for showing works of long-dead master painters."
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "Look at situations A–J below. Match each museum description (7–14) to the correct situation. Each letter may be used **once only**; **two** letters are not needed.",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "This museum displays enormous dinosaur skeletons collected from around the world. Younger visitors can join a special activity area where they search for hidden fossils in sand, just like real scientists. Entry is completely free, and the museum is open every day except Mondays. Guided tours for school groups can be booked in advance.",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Our gallery shows work by living artists working in painting, sculpture and video. Every Friday we stay open until nine in the evening, offering a peaceful space to look at art once the daytime crowds have gone. There is a small café inside. Standard entry costs eight pounds, but under-16s go free.",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Visitors of all ages can try dozens of hands-on experiments, from building simple circuits to launching model rockets. Our planetarium runs shows about space every hour. Teachers can arrange a full day of workshops for their class, with activities matched to different age groups. Booking ahead is strongly recommended.",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Housed in a converted railway station, this small museum keeps old photographs, letters and everyday objects showing how our town has changed over the last century. It is run entirely by local volunteers and entry is free, though donations are welcome. Opening hours are limited to weekend afternoons.",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Step aboard real ships that once carried cargo and passengers across the ocean, and see models showing how they were built. Knowledgeable guides lead tours explaining what life was like for sailors and dock workers. The museum overlooks a working harbour, so you can also watch modern boats coming and going.",
+                    "answer": "H"
+                  },
+                  {
+                    "type": "match",
+                    "text": "This colourful museum is filled with toys, games and dolls from the past hundred years. Children can try on old- fashioned costumes and play with reproduction toys in a dedicated activity room. It is particularly popular with families with children under ten, and a soft-play area is available for toddlers.",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Explore uniforms, medals and personal letters from conflicts of the past two centuries. On selected weekends, former service members visit to share their own experiences with the public in informal talks. The museum also holds occasional 'living history' days featuring re-enactments of historical events.",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Alongside preserved plants and taxidermy specimens of birds and mammals, this museum leads guided walks through the botanical gardens next door, pointing out rare and unusual species. The combination of indoor collections and outdoor scenery makes it a popular half-day visit for nature lovers of all ages.",
+                    "answer": "F"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Antarctica",
+            "text": "## Paragraph I\n\nAntarctica is, in almost every respect, a continent of extremes. It is the coldest, driest and windiest landmass on Earth, with temperatures at its interior capable of plunging below minus eighty degrees Celsius during winter. Despite receiving so little precipitation that parts of it qualify as desert, roughly ninety-eight per cent of its surface lies buried beneath a vast ice sheet, in places more than four kilometres thick. This enormous mass of frozen water represents around seventy per cent of the planet's fresh water, making the continent far more significant to global systems than its remote, seemingly empty landscape might suggest.\n\n## Paragraph II\n\nHuman beings did not set foot on Antarctica until relatively recently in historical terms, with the first confirmed landing occurring only in the early nineteenth century. The most celebrated chapter of Antarctic exploration, however, unfolded in the early twentieth century, when rival teams led by the Norwegian Roald Amundsen and the Englishman Robert Falcon Scott competed fiercely to become the first to reach the geographic South Pole. Amundsen's party arrived first, in December 1911, having planned their journey with meticulous care, while Scott's team reached the pole more than a month later, only to perish on the return journey, a tragedy that cemented their story in popular memory.\n\n## Paragraph III\n\nDespite its forbidding climate, the waters surrounding Antarctica teem with life, supported by vast numbers of a small shrimp-like creature known as krill, which forms the foundation of the entire Southern Ocean food web. Species ranging from several types of penguin to seals and enormous whales depend, directly or indirectly, on these abundant krill populations for survival. Emperor penguins, perhaps the continent's most famous inhabitants, have evolved a remarkable capacity to endure the Antarctic winter, huddling together in vast colonies to conserve warmth while males incubate eggs on their feet for months at a time.\n\n## Paragraph IV\n\nBuried within Antarctica's ice lies an extraordinarily detailed record of the planet's past climate. As snow accumulates year after year and gradually compresses into ice, tiny bubbles of ancient atmosphere become trapped within it, preserving a sample of the air as it existed thousands of years earlier. By drilling deep cores of ice and analysing these trapped bubbles, scientists have been able to reconstruct temperature and greenhouse gas concentrations stretching back several hundred thousand years, providing crucial evidence for understanding how the planet's climate has changed over time and how it might continue to change in the future.\n\n## Paragraph V\n\nUniquely among the world's continents, no single nation holds sovereign ownership over Antarctica. Instead, since 1959, it has been governed under the Antarctic Treaty, an international agreement that designates the continent as a zone reserved exclusively for peaceful purposes and scientific research, explicitly prohibiting military activity and the exploitation of mineral resources. Dozens of countries have since become signatories, operating research stations across the continent in a spirit of cooperation rarely matched elsewhere on the globe, an arrangement that has, remarkably, endured for well over six decades despite considerable geopolitical tension between some of its signatory nations.\n\n## Paragraph VI\n\nIn recent decades, however, growing evidence suggests that this remote and seemingly timeless landscape is undergoing rapid transformation. Satellite measurements have documented significant thinning and retreat of several major ice shelves, particularly along the Antarctic Peninsula, one of the fastest-warming regions on the planet. Should substantial portions of the continent's ice sheet eventually collapse into the ocean, the resulting rise in global sea levels would pose a serious threat to coastal communities worldwide. Consequently, Antarctica has become an important focus for climate scientists seeking to understand, and perhaps anticipate, the pace of future environmental change.",
+            "blocks": [
+              {
+                "instruction": "Choose the correct heading (A–H) for each paragraph from the list of headings. There are more headings than paragraphs, so **two** headings are not used.",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "A natural archive of Earth's climate history"
+                  },
+                  {
+                    "label": "B",
+                    "text": "Racing to be first: early exploration"
+                  },
+                  {
+                    "label": "C",
+                    "text": "Warning signs of a warming world"
+                  },
+                  {
+                    "label": "D",
+                    "text": "Tourism in a fragile landscape"
+                  },
+                  {
+                    "label": "E",
+                    "text": "Extreme geography at the bottom of the world"
+                  },
+                  {
+                    "label": "F",
+                    "text": "The search for mineral wealth"
+                  },
+                  {
+                    "label": "G",
+                    "text": "Life that thrives in the harshest conditions"
+                  },
+                  {
+                    "label": "H",
+                    "text": "A continent governed by international cooperation"
+                  }
+                ],
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Paragraph I",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph II",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph III",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph IV",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph V",
+                    "answer": "H"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph VI",
+                    "answer": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "public transport": "jamoat transporti",
+          "electric": "elektr",
+          "railway": "temir yo'l",
+          "timetables": "jadvallar",
+          "smart cards": "aqlli kartalar",
+          "patterns": "namunalar, qonuniyatlar",
+          "dinosaur": "dinozavr",
+          "skeletons": "skeletlar",
+          "fossils": "qazilma qoldiqlar",
+          "planetarium": "planetariy",
+          "veterans": "faxriylar",
+          "taxidermy": "to'ldirma hayvonlar",
+          "botanical": "botanika",
+          "vessels": "kemalar",
+          "re-enactments": "qayta ijro",
+          "antarctica": "Antarktida",
+          "extremes": "ekstremal holatlar",
+          "precipitation": "yog'ingarchilik",
+          "sovereign": "suveren",
+          "treaty": "shartnoma",
+          "krill": "krill (mayda qisqichbaqasimon)",
+          "incubate": "tuxum bosib ochirish",
+          "signatories": "imzo chekkan davlatlar",
+          "ice shelves": "muz shelflari",
+          "graphite": "grafit",
+          "deposit": "konsentratsiya, konning zaxirasi",
+          "smugglers": "kontrabandachilar",
+          "brittle": "mo'rt",
+          "kiln": "pech",
+          "blockade": "blokada",
+          "hexagonal": "olti burchakli",
+          "obsolescence": "eskirish",
+          "ubiquitous": "hamma joyda mavjud",
+          "persuade": "ishontirish",
+          "subsidised": "dotatsiya qilingan",
+          "detractors": "tanqidchilar",
+          "disclosed": "oshkor qilingan",
+          "deceptive": "aldamchi",
+          "endorsement": "tavsiya",
+          "privacy": "maxfiylik",
+          "commodity": "tovar"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "8845b092-06ae-53c6-93db-78100454e3fc",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 1–4 (Day 25)",
+      "duration_min": 18,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d25"
+        },
+        "audio_url": "marathon-d25-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Choose the best reply",
+            "instruction": "You will hear some sentences. You will hear each sentence **twice**. Choose the best reply to each sentence (**A, B or C**).",
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 1",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Which one is unusual?"
+                      },
+                      {
+                        "label": "B",
+                        "text": "You must go now"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Yeah, I have just read"
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 2",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Of course, it was speechless"
+                      },
+                      {
+                        "label": "B",
+                        "text": "At 6:30 the play starts"
+                      },
+                      {
+                        "label": "C",
+                        "text": "He played a main role"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 3",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "It is next to the bus stop"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Probably, at the end of the week"
+                      },
+                      {
+                        "label": "C",
+                        "text": "I am at my home now"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 4",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Not bad, thanks"
+                      },
+                      {
+                        "label": "B",
+                        "text": "He was a great guy"
+                      },
+                      {
+                        "label": "C",
+                        "text": "I can't stop laughing"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 5",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Thanks for your help"
+                      },
+                      {
+                        "label": "B",
+                        "text": "As usual, right?"
+                      },
+                      {
+                        "label": "C",
+                        "text": "It was the best time"
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 6",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Yes, please."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Yes, it is."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Yes, of course."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 7",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Likewise"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Be careful"
+                      },
+                      {
+                        "label": "C",
+                        "text": "I am single"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 8",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Bags are very expensive"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Probably, I have some cash"
+                      },
+                      {
+                        "label": "C",
+                        "text": "No, I can handle"
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 206.0,
+              "checkEnd": 214.8
+            }
+          },
+          {
+            "title": "Interview form",
+            "instruction": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write **ONE WORD and / or A NUMBER** for each answer.",
+            "text": "# INTERVIEW FORM\n\n**Name:** Vicky Brownlow\n\n**Age:** 22 years\n\n**Position applied for:** Office Manager\n\n**Two years' experience abroad**\n\n**First job**\n\n- worked for [[Family/a family]]\n- length of time stayed [[6/six/6 months/six months]]\n\n**Second job**\n\n- worked as [[Receptionist/a receptionist]] in a hotel\n\n**Third job**\n\n- worked for [[Bakery/a bakery]]\n- got up at [[4/four/4 o'clock/four o'clock/4:00]]\n\n**Bank International:**\n\n- worked in [[Foreign Department/foreign department/Foreign/the Foreign Department]]",
+            "blocks": [],
+            "timing": {
+              "start": 214.8,
+              "end": 478.4,
+              "checkEnd": 479.8
+            }
+          },
+          {
+            "title": "Next holiday",
+            "instruction": "You will hear people talking about their next holiday. Match each speaker with the information (**A–F**). There are **TWO EXTRA** options you do not need.",
+            "options_title": "Holiday plans",
+            "options": [
+              {
+                "label": "A",
+                "text": "Collect somebody"
+              },
+              {
+                "label": "B",
+                "text": "Have a medical check-up"
+              },
+              {
+                "label": "C",
+                "text": "Deliver supplies"
+              },
+              {
+                "label": "D",
+                "text": "Visit a relative"
+              },
+              {
+                "label": "E",
+                "text": "Do maintenance work"
+              },
+              {
+                "label": "F",
+                "text": "Have an operation"
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Speaker 1",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 2",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 3",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 4",
+                    "answer": "E"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 479.8,
+              "end": 887.3,
+              "checkEnd": 889.7
+            }
+          },
+          {
+            "title": "Map of Fitchton Railway Station",
+            "instruction": "You will hear someone giving a talk. Label the places (19–23) on the map (**A–I**). Some options are extra and you do not need to use them.",
+            "image": "marathon-d25-map.jpg",
+            "options": [
+              {
+                "label": "A",
+                "text": ""
+              },
+              {
+                "label": "B",
+                "text": ""
+              },
+              {
+                "label": "C",
+                "text": ""
+              },
+              {
+                "label": "D",
+                "text": ""
+              },
+              {
+                "label": "E",
+                "text": ""
+              },
+              {
+                "label": "F",
+                "text": ""
+              },
+              {
+                "label": "G",
+                "text": ""
+              },
+              {
+                "label": "H",
+                "text": ""
+              },
+              {
+                "label": "I",
+                "text": ""
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Bike racks",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Luggage lockers",
+                    "answer": "H"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Chemist's",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Toilet",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "News agency",
+                    "answer": "B"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 889.7,
+              "end": 1075.3,
+              "checkEnd": 1076.4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9a65b3e9-013a-5dcb-a801-83671658beac",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 4–5 (Day 26)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d26p45"
+        },
+        "qstart": 21,
+        "parts": [
+          {
+            "title": "The History of the Pencil",
+            "text": "The origins of the pencil can be traced to the discovery of a large deposit of pure graphite near Borrowdale, in the north of England, sometime around the middle of the sixteenth century. Local shepherds are said to have used lumps of the soft, dark material to mark their sheep, having noticed that it left a distinct mark without smudging as readily as charcoal. Because nobody at the time properly understood the mineral's true composition, it was widely, if mistakenly, believed to be a form of lead, an error immortalised in the enduring, if inaccurate, term ‘lead pencil’ still used today despite pencils never having contained any lead whatsoever. Within a few decades the deposit had become so prized that the English crown moved to restrict unauthorised mining, occasionally posting armed guards near the site to deter smugglers exporting the valuable mineral abroad. Given its usefulness for marking and drawing, demand for the material grew quickly, and the sticks of graphite were initially wrapped in string or sheepskin to keep users' hands clean and to hold the fragile material together.\n\nAs demand increased, craftsmen began searching for more durable and convenient ways of housing the brittle graphite. Italian manufacturers are generally credited with pioneering the practice of encasing thin rods of graphite within a hollow wooden tube, a design recognisably similar to the modern pencil. The German city of Nuremberg subsequently emerged as an important centre of pencil manufacturing, benefiting from access to good-quality wood and from the skills of local craftsmen experienced in producing fine wooden goods. Early wooden pencils produced in Nuremberg were often left unpainted, since manufacturers reasoned that visible high-quality wood grain reassured customers of the product's craftsmanship far more effectively than any painted finish could. By the eighteenth century, several established pencil-making firms had taken root in the region, some of which continue to operate as major stationery manufacturers to this day.\n\nA significant turning point in the pencil's development occurred in 1795, when the French scientist Nicolas- Jacques Conté patented an ingenious new method of preparing the graphite core. Conté's technique involved mixing powdered graphite with clay before firing the mixture in a kiln, a process that allowed manufacturers, for the first time, to control the hardness of the resulting pencil simply by adjusting the ratio of graphite to clay. News of Conté's breakthrough spread rapidly among manufacturers elsewhere in Europe, many of whom quickly abandoned their own less reliable graphite-preparation methods in favour of his now-standard approach. This innovation proved particularly timely, since a wartime trade blockade had cut France off from its usual supply of high-quality English graphite, forcing Conté to develop an alternative using the lower-grade graphite deposits available domestically. His clay-based method quickly spread beyond France and remains, in essentially unmodified form, the basis of how pencil cores are manufactured throughout the world today.\n\nThe nineteenth century brought increasing standardisation and mechanisation to pencil production, as manufacturers such as Faber, Staedtler and Eberhard Faber established large-scale factories capable of producing pencils in vast quantities. Competition among these firms drove rapid improvements in manufacturing precision, and by the century's end pencils bearing recognisable brand names were being exported to markets across the world. The now-familiar hexagonal shape was widely adopted because it prevented finished pencils from rolling off sloped drawing tables, while a standardised grading system, using combinations of the letters H and B alongside numbers, allowed customers to select a precise level of hardness or darkness suited to their particular needs, whether technical drafting or expressive sketching. These innovations transformed what had once been an\n\nirregular, hand-crafted product into a consistent, mass-produced item accessible to households and offices across the industrialised world.\n\nDespite the near-universal shift toward digital writing and drawing tools in recent decades, the humble pencil has proved remarkably resistant to obsolescence. Architects, engineers and artists continue to favour pencils for preliminary sketches and technical drawings, valuing the tactile control and easy correction they offer over their digital equivalents. Surveys of design students and professional draftspeople alike continue to report a persistent preference for pencil sketching during the earliest, most exploratory stages of a project, before any digital tool is introduced. Pencils also remain in everyday official use in some countries; polling stations in the United Kingdom, for instance, traditionally supply voters with pencils rather than pens. Simple, inexpensive and requiring no batteries or electricity, the pencil endures as a quietly indispensable tool more than four centuries after its accidental discovery on a hillside in northern England.",
+            "blocks": [
+              {
+                "instruction": "Questions 21–24. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "According to the passage, why does the term 'lead pencil' persist despite being inaccurate?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Pencils originally did contain a small amount of lead"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Graphite was mistakenly believed to be a type of lead when first discovered"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Early manufacturers deliberately marketed pencils using the word 'lead'"
+                      },
+                      {
+                        "label": "D",
+                        "text": "The mineral was renamed 'lead' for legal reasons in England"
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "What prompted Nicolas-Jacques Conté to develop his method of mixing graphite with clay?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "He wanted to make pencils cheaper to produce"
+                      },
+                      {
+                        "label": "B",
+                        "text": "He was trying to make pencils resistant to breaking"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Italian manufacturers had requested a new design"
+                      },
+                      {
+                        "label": "D",
+                        "text": "A trade blockade had cut off France's supply of high-quality graphite"
+                      }
+                    ],
+                    "answer": "D"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Why was the hexagonal shape widely adopted for pencils?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "It stopped pencils from rolling off sloping surfaces"
+                      },
+                      {
+                        "label": "B",
+                        "text": "It made pencils easier to sharpen"
+                      },
+                      {
+                        "label": "C",
+                        "text": "It allowed manufacturers to print branding more easily"
+                      },
+                      {
+                        "label": "D",
+                        "text": "It reduced the amount of wood needed per pencil"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "According to the passage, why do pencils remain popular among architects and engineers today?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "They are cheaper than digital drawing tools"
+                      },
+                      {
+                        "label": "B",
+                        "text": "They are required by professional regulations"
+                      },
+                      {
+                        "label": "C",
+                        "text": "They offer tactile control and are easy to correct"
+                      },
+                      {
+                        "label": "D",
+                        "text": "They produce more precise lines than any digital tool"
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 25–29. Do the statements agree with the information in the passage? Choose **True, False or Not Given**.",
+                "questions": [
+                  {
+                    "type": "tfng",
+                    "text": "Graphite was originally discovered in France.",
+                    "answer": "False"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Nicolas-Jacques Conté's method allowed manufacturers to control the hardness of pencils.",
+                    "answer": "True"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "The hexagonal pencil shape was first introduced in the sixteenth century.",
+                    "answer": "False"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Voters in the United Kingdom are traditionally given pencils at polling stations.",
+                    "answer": "True"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Eberhard Faber was the first company to mass-produce pencils using Conté's method.",
+                    "answer": "Not Given"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Why Advertising Matters",
+            "text": "Advertising occupies a peculiar position in modern life: simultaneously ubiquitous and, for many people, barely noticed, an ever-present backdrop to daily existence that nonetheless exerts a profound influence on economic activity and cultural life alike. In its most basic form, advertising serves simply to inform potential customers that a particular product or service exists, allowing markets to function efficiently by connecting buyers with sellers who might otherwise never become aware of one another. Economists have traditionally treated this informational role as advertising's clearest justification, since a marketplace in which buyers cannot easily discover what is available for purchase functions considerably less efficiently than one where relevant information circulates freely. Yet this straightforward informational function has, over the past century, been supplemented by something considerably more ambitious: a deliberate and increasingly sophisticated effort not merely to inform consumers but to persuade, and in doing so to shape preferences that might not otherwise have existed at all.\n\nCentral to this persuasive ambition is an intimate, if often unacknowledged, understanding of human psychology. Rather than appealing solely to rational calculation, effective advertising frequently targets emotion, aspiration and identity, associating a product not merely with its functional benefits but with a desirable lifestyle, social status or sense of belonging. Repetition, too, plays a crucial role: psychological research has long demonstrated that mere exposure to a stimulus, repeated sufficiently often, tends to increase familiarity and, correspondingly, favourable disposition toward it, quite apart from any conscious evaluation of its merits. Branding exploits this tendency systematically, cultivating instantly recognisable symbols, colours and slogans capable of triggering association and preference almost automatically, well below the threshold of deliberate conscious thought.\n\nBeyond its psychological dimension, advertising performs an economic function whose significance is easily underestimated. Revenue generated through advertising has historically subsidised, and in many cases entirely funded, an extraordinary range of media and services that consumers would otherwise have had to pay for directly, from commercial television broadcasting to, more recently, the search engines and social media platforms that dominate contemporary online life. Some economists therefore regard advertising less as a wasteful expense and more as an indirect subsidy that broadens public access to information and entertainment which might otherwise remain restricted to those able to pay for it directly. This arrangement has permitted an unprecedented degree of access to information and entertainment at negligible direct cost to the end user, even as it has simultaneously entrenched a business model in which the attention, and increasingly the personal data, of users themselves becomes the underlying commodity being sold to advertisers.\n\nThis state of affairs has not gone without considerable criticism. Detractors argue that advertising, far from serving consumers' genuine interests, often manipulates insecurities and manufactures artificial desires, fostering patterns of consumption that are neither economically sustainable nor conducive to genuine wellbeing. Particular concern has been directed toward advertising aimed at children, a demographic widely considered less equipped to distinguish persuasive intent from objective information, as well as toward the promotion of products, such as tobacco, alcohol or unhealthy foods, whose widespread consumption carries demonstrable public health costs. Such criticisms have, over time, prompted a range of regulatory responses intended to constrain advertising's more troubling excesses without eliminating its legitimate informational function altogether.\n\nContemporary regulation typically prohibits advertising that is deliberately misleading or deceptive, while imposing specific restrictions on the promotion of certain products considered especially harmful, particularly to younger or more vulnerable audiences. Many jurisdictions, for instance, now ban or severely restrict the advertising of tobacco products, and increasingly require that promotional content distributed by social media influencers be clearly disclosed as paid advertising rather than presented as spontaneous, disinterested endorsement. Such regulatory frameworks reflect an ongoing, and perhaps ultimately irresolvable, tension between protecting consumers from manipulation and preserving the commercial speech that continues to fund much of the media landscape upon which contemporary public discourse depends.\n\nThe digital era has, if anything, intensified rather than resolved these underlying tensions. Advertisers today can draw upon vast quantities of behavioural data, collected largely without most users' full awareness or comprehension, to construct remarkably precise psychological and demographic profiles, enabling advertisements to be targeted with a degree of individual specificity unimaginable to earlier generations of marketers. While such targeting arguably makes advertising more relevant and less intrusive for the individual consumer, it has simultaneously provoked mounting concern over privacy, algorithmic manipulation and the concentration of extraordinary commercial power within a small number of technology companies capable of mediating access to consumer attention on a genuinely unprecedented, global scale.",
+            "blocks": [
+              {
+                "instruction": "Questions 30–33. Complete the sentences. Write **ONE WORD** from the passage for each answer.",
+                "questions": [
+                  {
+                    "type": "fill",
+                    "text": "In its simplest form, advertising exists purely to ___ consumers that a product or service is available.",
+                    "answer": "inform"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "Advertisers rely on the psychological effect of ___, since repeated exposure alone tends to build familiarity and favourable feeling.",
+                    "answer": "repetition"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "Much of today's media and online content has historically been ___ by revenue earned from advertising.",
+                    "answer": "subsidised/subsidized"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "Social media influencers are now increasingly required to ___ sponsored content as paid advertising rather than genuine endorsement.",
+                    "answer": "disclose"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 34–35. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "According to the passage, why has advertising aimed at children attracted particular criticism?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Children are thought to be less able to recognise persuasive intent"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Children's advertising is more expensive to produce"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Most countries have already banned it outright"
+                      },
+                      {
+                        "label": "D",
+                        "text": "It relies less on emotional appeal than adult advertising"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "What concern does the passage raise about digital advertising?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "It has made advertising less profitable for technology companies"
+                      },
+                      {
+                        "label": "B",
+                        "text": "It has reduced the overall amount of data companies collect"
+                      },
+                      {
+                        "label": "C",
+                        "text": "It raises concerns about privacy and the concentration of commercial power"
+                      },
+                      {
+                        "label": "D",
+                        "text": "It has made advertisements less precisely targeted than before"
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "public transport": "jamoat transporti",
+          "electric": "elektr",
+          "railway": "temir yo'l",
+          "timetables": "jadvallar",
+          "smart cards": "aqlli kartalar",
+          "patterns": "namunalar, qonuniyatlar",
+          "dinosaur": "dinozavr",
+          "skeletons": "skeletlar",
+          "fossils": "qazilma qoldiqlar",
+          "planetarium": "planetariy",
+          "veterans": "faxriylar",
+          "taxidermy": "to'ldirma hayvonlar",
+          "botanical": "botanika",
+          "vessels": "kemalar",
+          "re-enactments": "qayta ijro",
+          "antarctica": "Antarktida",
+          "extremes": "ekstremal holatlar",
+          "precipitation": "yog'ingarchilik",
+          "sovereign": "suveren",
+          "treaty": "shartnoma",
+          "krill": "krill (mayda qisqichbaqasimon)",
+          "incubate": "tuxum bosib ochirish",
+          "signatories": "imzo chekkan davlatlar",
+          "ice shelves": "muz shelflari",
+          "graphite": "grafit",
+          "deposit": "konsentratsiya, konning zaxirasi",
+          "smugglers": "kontrabandachilar",
+          "brittle": "mo'rt",
+          "kiln": "pech",
+          "blockade": "blokada",
+          "hexagonal": "olti burchakli",
+          "obsolescence": "eskirish",
+          "ubiquitous": "hamma joyda mavjud",
+          "persuade": "ishontirish",
+          "subsidised": "dotatsiya qilingan",
+          "detractors": "tanqidchilar",
+          "disclosed": "oshkor qilingan",
+          "deceptive": "aldamchi",
+          "endorsement": "tavsiya",
+          "privacy": "maxfiylik",
+          "commodity": "tovar"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "71472574-d8b4-5d20-a4ed-329192da9976",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 5–6 (Day 26)",
+      "duration_min": 17,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d26"
+        },
+        "audio_url": "marathon-d26-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Three extracts",
+            "instruction": "You will hear three extracts. Choose the correct answer (**A, B or C**) for each question (24–29).",
+            "blocks": [
+              {
+                "instruction": "Extract One",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "What is Colin's opinion of their new boss?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "She fails to consult with colleagues."
+                      },
+                      {
+                        "label": "B",
+                        "text": "She is too keen to establish new working practices."
+                      },
+                      {
+                        "label": "C",
+                        "text": "She has little understanding of the organisation's history."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "When talking about the problem, Eva is",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "trying to suggest that it is unimportant."
+                      },
+                      {
+                        "label": "B",
+                        "text": "comparing alternative ways of solving it."
+                      },
+                      {
+                        "label": "C",
+                        "text": "encouraging Colin to take a more positive attitude to it."
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Two",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "What is the expert doing at the start of the interview?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "explaining what can ruin a restoration job"
+                      },
+                      {
+                        "label": "B",
+                        "text": "comparing various methods of restoration she uses"
+                      },
+                      {
+                        "label": "C",
+                        "text": "describing the difficulties of matching colours during restoration"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "How does the expert feel about leaving visible cracks in the finished vase?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "They should be avoided if at all possible."
+                      },
+                      {
+                        "label": "B",
+                        "text": "They are part of the vase's history and should be seen."
+                      },
+                      {
+                        "label": "C",
+                        "text": "They affect the value of the vase rather than its appearance."
+                      }
+                    ],
+                    "answer": "B"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Three",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "The man wants a ferry service between the mainland and the island because",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "he is keen to develop tourism on the island."
+                      },
+                      {
+                        "label": "B",
+                        "text": "he thinks more young people would come to live on the island."
+                      },
+                      {
+                        "label": "C",
+                        "text": "he feels the island people should not be isolated from modern life."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "The speakers have different opinions about whether",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "creating an airport would be advantageous."
+                      },
+                      {
+                        "label": "B",
+                        "text": "building houses on the beach would be advisable."
+                      },
+                      {
+                        "label": "C",
+                        "text": "commercial development would spoil the island's unique nature."
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 438.5,
+              "checkEnd": 442.2
+            }
+          },
+          {
+            "title": "The museum",
+            "instruction": "You will hear a lecture. For each question, fill in the missing information in the numbered spaces. Write **ONE WORD**.",
+            "text": "# THE MUSEUM\n\nThis museum houses objects collected by the [[Cultural society/society/cultural society]] based in the city.\n\nIt has one of the country's best galleries containing natural science exhibits.\n\nThe museum's displays of [[Butterflies/butterfly]] and birds are closed to visitors at present.\n\nThe section called \"let's interact\" is popular with young people.\n\nThe picture galleries contain works on various themes by [[Germans/German]] artists.\n\nThe museum's [[Heating]] needs modernising.\n\nThe guide uses the word [[Intimidating]] to describe the Rutland Dinosaur's effect on people.\n\nPolystyrene was used to reconstruct most of the Rutland Dinosaur's [[Tail]].",
+            "blocks": [],
+            "timing": {
+              "start": 442.2,
+              "end": 811.9,
+              "checkEnd": 816.9
+            }
+          }
+        ],
+        "qstart": 24
       }
     }
   ]
