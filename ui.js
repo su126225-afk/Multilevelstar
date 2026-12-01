@@ -76,9 +76,9 @@ let tgPending = null;   // verified Telegram user waiting for the group-code ste
 
 function groupStep(prefill = '') {
   modal(`<h2>Who is taking the test?</h2>
-    <p class="muted">Enter your name and the group code your teacher gave you. Your results will be saved and shown on the leaderboard.</p>
+    <p class="muted">Enter your name. If your teacher gave you a group code, enter it too (otherwise leave it empty). Your results will be saved and shown on the leaderboard.</p>
     <label class="lbl">Full name</label><input class="inp" id="stName" placeholder="e.g. Azizbek Karimov" autocomplete="name" maxlength="60" value="${esc(prefill)}">
-    <label class="lbl">Group code</label><input class="inp" id="stCode" placeholder="e.g. IELTS-7" autocomplete="off" maxlength="30" style="text-transform:uppercase">
+    <label class="lbl">Group code (optional)</label><input class="inp" id="stCode" placeholder="Leave empty if you have no code" autocomplete="off" maxlength="30" style="text-transform:uppercase">
     <div class="err" id="stErr"></div>
     <div class="row" style="margin-top:8px"><button class="btn primary grow" data-act="studentSubmit" id="stBtn">Continue ${icon('arrow', 18)}</button></div>`);
   setTimeout(() => (prefill ? $('#stCode') : $('#stName'))?.focus(), 50);
@@ -136,10 +136,9 @@ export function requireStudent() {
   });
 }
 actions.studentSubmit = async () => {
-  const name = $('#stName').value.trim().replace(/\s+/g, ' '), code = $('#stCode').value.trim().toUpperCase();
+  const name = $('#stName').value.trim().replace(/\s+/g, ' '), code = $('#stCode').value.trim().toUpperCase() || 'OPEN';
   const err = $('#stErr');
   if (name.length < 2) return void (err.textContent = 'Please enter your full name.');
-  if (!code) return void (err.textContent = 'Please enter your group code.');
   const btn = $('#stBtn'); btn.disabled = true; err.textContent = '';
   try {
     const gname = await store.checkGroup(code);
