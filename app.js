@@ -4,7 +4,8 @@ import { initStore, store } from './store.js';
 import { esc } from './logic.js';
 import { $, actions, inputs, icon, S, requireStudent, initials, toast, recheckMembership } from './ui.js';
 import * as V from './views-student.js?v=12';
-import * as A from './views-admin.js?v=8';
+import * as A from './views-admin.js?v=9';
+import * as KY from './views-keys.js?v=1';
 import * as W from './views-writing.js';
 import * as VC from './views-vocab.js';
 import * as SP from './views-speaking.js';
@@ -37,6 +38,7 @@ const routes = [
   [/^\/result\/([\w-]+)$/, V.resultView],
   [/^\/admin$/, A.adminHome],
   [/^\/admin\/test\/([\w-]+)$/, A.adminEditor],
+  [/^\/admin\/keys\/([\w-]+)$/, KY.keysEditor],
 ];
 
 function renderNav(path) {

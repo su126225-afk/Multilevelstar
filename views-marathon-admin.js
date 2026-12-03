@@ -22,7 +22,7 @@ export async function marathonTab(body) {
   const active = accs.filter(a => a.active && a.expires_on >= today).length;
   body.innerHTML = `
     <div class="panel"><div class="row between wrapx"><div><b>1. Kontent</b><div class="muted" style="font-size:14px">Serverda ${daysSynced} kunlik reja bor · sayt faylida (marathon.json) ${bundled} kun. Yangi kunlar qo'shilganda shu tugmani bosing.</div></div>
-      <button class="btn primary sm" data-act="marSync">${icon('arrow', 14)} Kontentni yuklash / yangilash</button></div></div>
+      <button class="btn sm" data-act="marCheck">Tekshirish</button> <button class="btn primary sm" data-act="marSync">${icon('arrow', 14)} Kontentni yuklash / yangilash</button></div></div>
 
     <div class="panel mt"><b>2. Yangi o'quvchi (login + parol)</b>
       <div class="row wrapx mt" style="gap:10px;align-items:flex-end">
@@ -105,24 +105,92 @@ actions.accDel = async el => {
   refresh();
 };
 
+const fetchJson = async name => {
+  const r = await fetch(name + '?t=' + Date.now(), { cache: 'no-store' });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+};
+const taskTitle = (mj, day, id) => mj.days.find(d => d.day === day)?.tasks.find(t => t.id === id)?.title || id;
+const sameTasks = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
+
 actions.marSync = async el => {
   const mj = ST?._mj; if (!mj?.days?.length) return toast('marathon.json topilmadi', 'bad');
   el.disabled = true;
+  const issues = [], info = [];
   try {
     const refs = new Set();
     mj.days.forEach(d => d.tasks.forEach(t => { if (t.ref) refs.add(t.ref); }));
-    let nTests = 0;
+    let nTests = 0, skipped = 0, bundle = null;
+    try { bundle = (await fetchJson('tests.json')).tests; }
+    catch (e) { issues.push(`tests.json o'qilmadi (${e.message}). Fayl GitHub'da bormi va nomi aynan tests.json mi?`); }
+    if (bundle) {
+      const inFile = new Set(bundle.map(t => t.id));
+      const testRefs = new Set(); mj.days.forEach(d => d.tasks.forEach(t => { if (t.ref && (t.type === 'reading' || t.type === 'listening')) testRefs.add(t.ref); }));
+      const noFile = [...testRefs].filter(id => !inFile.has(id));
+      if (noFile.length) issues.push(`tests.json da yo'q testlar: ${noFile.length} ta. Fayl eski bo'lishi mumkin (faylda ${bundle.length} ta test bor).`);
+      const prot = new Set(await store.keyEditedIds().catch(() => []));
+      const cand = bundle.filter(t => refs.has(t.id) || t.data?.marathon);
+      const list = cand.filter(t => !prot.has(t.id)); skipped = cand.length - list.length;
+      for (let i = 0; i < list.length; i += 4) {
+        const batch = list.slice(i, i + 4).map(t => ({ published: true, ...t }));
+        try { await store.saveTests(batch); nTests += batch.length; }
+        catch { for (const t of batch) { try { await store.saveTests([t]); nTests++; } catch (e) { issues.push(`Test saqlanmadi: ${t.title} — ${e.message}`); } } }
+      }
+    }
+    let nW = 0;
+    for (const w of mj.writing || []) { try { await store.saveWritingTask({ published: true, image_url: '', ...w }); nW++; } catch (e) { issues.push(`Writing saqlanmadi: ${w.title} — ${e.message}`); } }
+    try { await store.marSaveDays(Object.fromEntries(mj.days.map(d => [d.day, d.tasks.map(t => t.id)]))); }
+    catch (e) { issues.push(`Kunlar ro'yxati saqlanmadi: ${e.message}`); }
+    // saqlangandan keyin bazani tekshirish
     try {
-      const tj = await (await fetch('tests.json?t=' + Date.now(), { cache: 'no-store' })).json();
-      const list = tj.tests.filter(t => refs.has(t.id) || t.data?.marathon);
-      for (let i = 0; i < list.length; i += 4) await store.saveTests(list.slice(i, i + 4).map(t => ({ published: true, ...t })));
-      nTests = list.length;
-    } catch { /* tests.json yo'q */ }
-    for (const w of mj.writing || []) await store.saveWritingTask({ published: true, image_url: '', ...w });
-    await store.marSaveDays(Object.fromEntries(mj.days.map(d => [d.day, d.tasks.map(t => t.id)])));
-    toast(`Tayyor: ${mj.days.length} kun, ${nTests} test, ${(mj.writing || []).length} writing`, 'ok');
+      const ids = new Set(await store.testIds());
+      const miss = [];
+      mj.days.forEach(d => d.tasks.forEach(t => { if (t.ref && (t.type === 'reading' || t.type === 'listening') && !ids.has(t.ref)) miss.push(`Kun ${d.day}: ${t.title}`); }));
+      if (miss.length) issues.push(`Bazada hali yo'q (${miss.length}): ${miss.slice(0, 10).join('; ')}${miss.length > 10 ? '…' : ''}`);
+    } catch (e) { info.push('Bazani tekshirib bo\'lmadi: ' + e.message); }
+    const msg = `${mj.days.length} kun, ${nTests} test, ${nW} writing${skipped ? `, ${skipped} test o'tkazildi (kalit tahrirlangan)` : ''}`;
+    if (issues.length) {
+      modal(`<h2>Sinxronlash: muammolar bor</h2><p class="muted">Saqlandi: ${esc(msg)}</p><ul style="line-height:1.7;padding-left:20px">${issues.map(x => `<li>${esc(x)}</li>`).join('')}</ul><button class="btn primary" data-act="closeModal">OK</button>`, true);
+      toast('Muammolar bor — oynani o\'qing', 'bad');
+    } else toast(`Tayyor: ${msg} · bazada tekshirildi ✓`, 'ok');
   } catch (e) { toast(e.message, 'bad'); }
   refresh();
+};
+
+actions.marCheck = async el => {
+  const mj = ST?._mj; if (!mj?.days?.length) return toast('marathon.json topilmadi', 'bad');
+  el.disabled = true; el.textContent = 'Tekshirilmoqda…';
+  const lines = [], rows = [];
+  try {
+    let bundle = null;
+    try { bundle = (await fetchJson('tests.json')).tests; lines.push([true, `tests.json: ${bundle.length} ta test (marathon testlari: ${bundle.filter(t => t.data?.marathon).length})`]); }
+    catch (e) { lines.push([false, `tests.json o'qilmadi: ${e.message}`]); }
+    lines.push([true, `marathon.json: ${mj.days.length} kun, ${(mj.writing || []).length} writing`]);
+    const inFile = new Set((bundle || []).map(t => t.id));
+    let dbIds = new Set(); try { dbIds = new Set(await store.testIds()); lines.push([true, `Bazada: ${dbIds.size} ta test`]); } catch (e) { lines.push([false, `Bazani o'qib bo'lmadi: ${e.message}`]); }
+    let wIds = new Set(); try { wIds = new Set((await store.listWritingTasks()).map(w => w.id)); } catch { /* ignore */ }
+    const serverDays = ST.days || {};
+    for (const d of mj.days) {
+      const probs = [];
+      for (const t of d.tasks) {
+        if (t.ref && (t.type === 'reading' || t.type === 'listening')) {
+          if (!inFile.has(t.ref)) probs.push(`${t.title}: tests.json da yo'q`);
+          if (!dbIds.has(t.ref)) probs.push(`${t.title}: bazada yo'q`);
+        } else if (t.type === 'writing' && t.ref && wIds.size && !wIds.has(t.ref)) probs.push(`${t.title}: bazada yo'q (writing)`);
+      }
+      const srv = serverDays[d.day] || [], mine = d.tasks.map(t => t.id);
+      if (!srv.length) probs.push('kun reja serverda yo\'q');
+      else if (!sameTasks(srv, mine)) probs.push(`vazifalar ro'yxati farq qiladi (serverda ${srv.length} ta, faylda ${mine.length} ta)`);
+      rows.push([d.day, probs]);
+    }
+  } catch (e) { lines.push([false, e.message]); }
+  const bad = rows.filter(r => r[1].length);
+  modal(`<h2>Kontent holati</h2>
+    <ul style="line-height:1.7;padding-left:20px">${lines.map(([ok, t]) => `<li>${ok ? '✓' : '✗'} ${esc(t)}</li>`).join('')}</ul>
+    ${bad.length ? `<p><b>${bad.length} ta kunda muammo bor:</b></p><ul style="line-height:1.7;padding-left:20px">${bad.map(([d, p]) => `<li><b>Kun ${d}:</b> ${p.map(esc).join(' · ')}</li>`).join('')}</ul><p class="muted">Tuzatish: GitHub'dagi tests.json va marathon.json yangi ekanini tekshiring, so'ng "Kontentni yuklash / yangilash" ni bosing.</p>`
+      : `<p>✓ ${rows.length} kunning hammasi joyida: testlar ham faylda, ham bazada bor, kunlar ro'yxati mos.</p>`}
+    <button class="btn primary" data-act="closeModal">OK</button>`, true);
+  el.disabled = false; el.textContent = 'Tekshirish';
 };
 actions.marSettings = async () => {
   const w = Number($('#marWin').value), l = Number($('#marLim').value);

@@ -35,6 +35,8 @@ const local = {
     return published ? t.filter(x => x.published) : t;
   },
   async getTest(id) { return LS.get('tests', []).find(t => t.id === id) || null; },
+  async testIds() { return LS.get('tests', []).map(t => t.id); },
+  async keyEditedIds() { return LS.get('tests', []).filter(t => t.data?.keyEdited).map(t => t.id); },
   async saveTest(t) {
     const all = LS.get('tests', []);
     const i = all.findIndex(x => x.id === t.id);
@@ -178,6 +180,8 @@ async function makeCloud() {
       return ok(q);
     },
     async getTest(id) { return ok(sb.from('tests').select('*').eq('id', id).maybeSingle()); },
+    async testIds() { return (await ok(sb.from('tests').select('id'))).map(x => x.id); },
+    async keyEditedIds() { return (await ok(sb.from('tests').select('id').eq('data->>keyEdited', 'true'))).map(x => x.id); },
     async saveTest(t) { return ok(sb.from('tests').upsert(t).select().single()); },
     async saveTests(list) { await ok(sb.from('tests').upsert(list)); },
     async deleteTest(id) { await ok(sb.from('tests').delete().eq('id', id)); },

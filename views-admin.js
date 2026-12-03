@@ -5,7 +5,7 @@ import { writingTab, studentsTab } from './views-writing.js';
 import { vocabTab } from './views-vocab.js';
 import { speakingTab } from './views-speaking.js';
 import { mockTab } from './views-mock.js';
-import { marathonTab } from './views-marathon-admin.js';
+import { marathonTab } from './views-marathon-admin.js?v=2';
 import { $, $$, actions, inputs, toast, icon, go, confirmBox, modal, closeModal } from './ui.js';
 
 const adm = { tab: 'tests', rf: { section: '', group: '' } };
@@ -64,6 +64,7 @@ async function testsTab(body) {
       ${tests.map(t => `<tr><td><b>${esc(t.title)}</b></td><td><span class="badge ${t.format === 'multilevel' ? 'multi' : 'ielts'}">${t.format === 'multilevel' ? 'Multilevel' : 'IELTS'}</span> <span class="badge">${t.section}</span></td>
         <td>${testMeta(t).q}</td><td>${t.published ? '<span class="badge ok">Published</span>' : '<span class="badge draft">Draft</span>'}</td>
         <td class="r"><a class="btn sm" href="#/test/${t.id}">Preview</a> <a class="btn sm" href="#/admin/test/${t.id}">${icon('edit', 14)} Edit</a>
+          <a class="btn sm" href="#/admin/keys/${t.id}">Kalit</a>
           <button class="btn sm" data-act="togglePub" data-id="${t.id}">${t.published ? 'Unpublish' : 'Publish'}</button>
           <button class="btn sm" data-act="dupTest" data-id="${t.id}">Copy</button>
           <button class="btn sm danger" data-act="delTest" data-id="${t.id}">${icon('trash', 14)}</button></td></tr>`).join('')}
@@ -83,12 +84,19 @@ actions.delTest = async el => {
 };
 actions.importBundle = async () => {
   let bundle;
-  try { const r = await fetch('tests.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error(); bundle = (await r.json()).tests; } catch { return toast('tests.json was not found next to index.html', 'bad'); }
-  if (!(await confirmBox('Import bundled tests?', `${bundle.length} tests will be added (existing ones with the same id are updated).`, 'Import'))) return;
-  try {
-    for (let i = 0; i < bundle.length; i += 4) await store.saveTests(bundle.slice(i, i + 4));
-    toast(`Imported ${bundle.length} tests`, 'ok');
-  } catch (e) { toast(e.message, 'bad'); }
+  try { const r = await fetch('tests.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw new Error('HTTP ' + r.status); bundle = (await r.json()).tests; } catch (e) { return toast('tests.json o\'qilmadi: ' + e.message, 'bad'); }
+  const prot = new Set(await store.keyEditedIds().catch(() => []));
+  const list = bundle.filter(t => !prot.has(t.id));
+  const skipped = bundle.length - list.length;
+  if (!(await confirmBox('Import bundled tests?', `Fayldagi testlar: ${bundle.length}. ${list.length} tests will be added (existing ones with the same id are updated).${skipped ? ` Kaliti qo'lda tahrirlangan ${skipped} ta test o'tkazib yuboriladi.` : ''}`, 'Import'))) return;
+  const failed = [];
+  for (let i = 0; i < list.length; i += 4) {
+    const batch = list.slice(i, i + 4);
+    try { await store.saveTests(batch); }
+    catch { for (const t of batch) { try { await store.saveTests([t]); } catch (e) { failed.push(`${t.title}: ${e.message}`); } } }
+  }
+  if (failed.length) modal(`<h2>${failed.length} ta testni saqlab bo'lmadi</h2><pre class="code" style="white-space:pre-wrap;margin:14px 0">${esc(failed.slice(0, 15).join('\n'))}</pre><button class="btn primary" data-act="closeModal">OK</button>`);
+  toast(`Imported ${list.length - failed.length} of ${list.length} tests${skipped ? `, ${skipped} skipped (kalit tahrirlangan)` : ''}`, failed.length ? 'bad' : 'ok');
   rerenderAdmin();
 };
 
