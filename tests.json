@@ -45099,6 +45099,1008 @@
         ],
         "qstart": 24
       }
+    },
+    {
+      "id": "5c8217f7-3f0e-58ed-9efd-e5437424b5a3",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 1–3 (Day 27)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d27p123"
+        },
+        "parts": [
+          {
+            "title": "Olivia's trip",
+            "instruction": "Read the text. Fill in each gap with **ONE WORD**. You must use a word which is somewhere in the rest of the text.",
+            "text": "Olivia loves travelling. One day they travelled to a town. It was a beautiful [[town]] near the sea. It was the fist time for Olivia to be near the [[sea]] sea. The town was great they tried different food there. The thing Olivia loved about the city was its [[food]]. One day they took a tour on the boat. Olivia always wanted to travel on a [[boat]]. They also visited a small island. The [[island]] was filled with flowers. They took pictures of many [[flowers]]",
+            "blocks": []
+          },
+          {
+            "title": "Choosing a course",
+            "options_title": "Situations A–J",
+            "options": [
+              {
+                "label": "A",
+                "text": "You want to join a photography course that includes trips to different locations."
+              },
+              {
+                "label": "B",
+                "text": "You want a writing course that focuses on publishing short stories."
+              },
+              {
+                "label": "C",
+                "text": "You need a course that combines cooking classes with learning about nutrition."
+              },
+              {
+                "label": "D",
+                "text": "You are looking for a course that teaches coding for beginners and provides job support after completion."
+              },
+              {
+                "label": "E",
+                "text": "You want a course that improves your public speaking skills and offers evening classes."
+              },
+              {
+                "label": "F",
+                "text": "You need a weekend course that will help you start your own business."
+              },
+              {
+                "label": "G",
+                "text": "You are looking for an art course where materials are provided for free."
+              },
+              {
+                "label": "H",
+                "text": "You want a fitness-related course that also includes lessons on injury prevention."
+              },
+              {
+                "label": "I",
+                "text": "You want a course that allows you to earn a certificate quickly and study online."
+              },
+              {
+                "label": "J",
+                "text": "You are looking for a language course that includes cultural activities and excursions."
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "Read the course descriptions (7–14) and the situations (A–J). Match each course to the situation described. Each situation can be used **once only**; **two** options are not needed.",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "This course is designed to boost your public speaking confidence in both personal and professional settings. Classes are held in the evenings during the week, and practical workshops are offered on weekends. Students practice speaking in front of groups and receive individual coaching.",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Perfect for those who need flexibility, this course is 100% online and can be completed in as little as four weeks. Topics include SEO, social media marketing, and content creation. A certificate is awarded immediately after finishing the final project.",
+                    "answer": "I"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Held in a fully equipped kitchen classroom, this workshop offers participants the chance to prepare a variety of dishes while learning about the nutritional value of different foods. Courses run twice weekly, and all ingredients are provided.",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "No previous experience needed! In this eight-week intensive, students learn basic coding languages and build real-world projects. The boot camp also provides career counselling, CV writing help, and links to local tech companies for internships.",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Students learn camera skills, lighting, and editing techniques. Regular field trips to city landmarks and countryside locations are included, allowing students to practice on different landscapes and settings. Cameras can be borrowed if necessary.",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "This fast-paced two-day course covers business planning, marketing strategies, and funding advice for anyone wanting to launch their own company. Guest speakers include successful entrepreneurs who share their experiences.",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "An open and welcoming course for anyone interested in painting, drawing, and sculpture. All materials such as paints, brushes, canvases, and clay are provided free of charge. Students showcase their work at a final exhibition.",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "This fitness course offers daily exercise sessions plus weekly seminars on injury prevention, stretching techniques, and body recovery practices. Open to people of all fitness levels, with flexible scheduling options.",
+                    "answer": "H"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Technology in education",
+            "text": "## Paragraph I\n\nOne of the biggest transformations in education has been the ability for students to learn anywhere, anytime. Technology has made it possible to attend virtual classes while sitting at home, in a café, or even while travelling. Mobile devices, educational apps, and online platforms allow students to access study materials and submit assignments around the clock. This flexibility has made education more accessible to working students, parents, and people living in remote areas who might otherwise be unable to attend traditional classes.\n\n## Paragraph II\n\nThe use of video tutorials have dramatically improved how subjects are taught. From short, animated videos explaining scientific concepts to full-length recorded lectures from top universities, students can now learn complex ideas in a visual and engaging way. Educational platforms like YouTube, Khan Academy, and Coursera have made video learning an essential part of the modern educational experience. Moreover, students can pause, rewind, and rewatch difficult parts, which is a huge advantage compared to live-only lectures.\n\n## Paragraph III\n\nAs students gain more access to technology, the style of learning has shifted from teacher-led instruction to more self- directed learning. Students are encouraged to take responsibility for their education by researching topics independently, completing online exercises, and developing problem-solving skills outside the classroom. Although teachers still provide guidance, today’s learners are often expected to be more proactive, setting their own goals and managing their own study time effectively.\n\n## Paragraph IV\n\nDespite the many opportunities that educational technology offers, not everyone can benefit equally. Students living in low- income or rural areas may not have reliable internet access or suitable devices for online learning. Even in urban areas, some families cannot afford laptops or private internet connections. As a result, the digital divide remains a serious issue, and it continues to create gaps in educational achievement around the world.\n\n## Paragraph V\n\nThanks to technology, teachers are able to monitor student progress more effectively and provide feedback faster than ever before. Online learning management systems allow teachers to quickly grade assignments, create quizzes with automatic scoring, and communicate with students via instant messaging or forums. Immediate feedback helps students understand their mistakes and correct them early, leading to improved learning outcomes over time.\n\n## Paragraph VI\n\nIn the past, higher education was often limited to those who could physically attend a university. Now, students from nearly every country can enrol in online degree programs without leaving their homes. Universities offer virtual courses that include live discussions, online exams, and digital project work. For working adults, parents, and students with disabilities, this global access to education is a game changer, giving more people the chance to improve their knowledge and skills.",
+            "blocks": [
+              {
+                "instruction": "Choose the most appropriate heading (A–H) for each paragraph (15–20). There are more headings than paragraphs, so **two** headings are not used. Each heading can be used only **once**.",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "New ways of learning anytime and anywhere E. Challenges for teachers"
+                  },
+                  {
+                    "label": "B",
+                    "text": "The role of visual content in education"
+                  },
+                  {
+                    "label": "C",
+                    "text": "Problems with technology access"
+                  },
+                  {
+                    "label": "D",
+                    "text": "More student independence"
+                  },
+                  {
+                    "label": "E",
+                    "text": "Challenges for teachers"
+                  },
+                  {
+                    "label": "F",
+                    "text": "Online education and global reach"
+                  },
+                  {
+                    "label": "G",
+                    "text": "Traditional methods still in use"
+                  },
+                  {
+                    "label": "H",
+                    "text": "Faster feedback and communication"
+                  }
+                ],
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Paragraph I",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph II",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph III",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph IV",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph V",
+                    "answer": "H"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph VI",
+                    "answer": "F"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "boost": "oshirmoq",
+          "workshops": "amaliy mashg'ulotlar",
+          "nutrition": "oziqlanish",
+          "entrepreneurs": "tadbirkorlar",
+          "injury prevention": "jarohatning oldini olish",
+          "internship": "amaliyot",
+          "transformation": "o'zgarish",
+          "remote areas": "chekka hududlar",
+          "self-directed": "mustaqil",
+          "proactive": "tashabbuskor",
+          "digital divide": "raqamli tengsizlik",
+          "feedback": "fikr-mulohaza",
+          "enrol": "ro'yxatdan o'tmoq",
+          "labrador": "labrador (it zoti)",
+          "latch": "zulf",
+          "hood": "kapyushon",
+          "artificial intelligence": "sun'iy intellekt",
+          "simulation": "taqlid",
+          "algorithms": "algoritmlar",
+          "neural networks": "neyron tarmoqlar",
+          "surveillance": "kuzatuv",
+          "bias": "tarafkashlik",
+          "autonomous": "avtonom",
+          "displacement": "siqib chiqarish",
+          "equitably": "adolatli",
+          "regulate": "tartibga solmoq",
+          "deceptive": "aldamchi"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "e6ddad59-3ba2-52f0-9909-85a7e7493fe6",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 1–4 (Day 27)",
+      "duration_min": 23,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d27"
+        },
+        "audio_url": "marathon-d27-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Choose the correct reply",
+            "instruction": "You will hear some sentences. You will hear each sentence **twice**. Choose the correct reply to each sentence (**A, B or C**).",
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 1",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "I'll go and find it."
+                      },
+                      {
+                        "label": "B",
+                        "text": "You can borrow it."
+                      },
+                      {
+                        "label": "C",
+                        "text": "I didn't buy it."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 2",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "I thought they won."
+                      },
+                      {
+                        "label": "B",
+                        "text": "It was a bit boring."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Only at the weekend."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 3",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "At around four."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Only on Sunday."
+                      },
+                      {
+                        "label": "C",
+                        "text": "At the end of the street."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 4",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Very well, thank you."
+                      },
+                      {
+                        "label": "B",
+                        "text": "I went to the cinema."
+                      },
+                      {
+                        "label": "C",
+                        "text": "They can't wait here."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 5",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "I was upset, but I'll keep practising."
+                      },
+                      {
+                        "label": "B",
+                        "text": "I practise yesterday."
+                      },
+                      {
+                        "label": "C",
+                        "text": "On the road."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 6",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Yes, please."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Yes, it is."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Yes, of course."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 7",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Me too."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Watch out."
+                      },
+                      {
+                        "label": "C",
+                        "text": "I think so."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 8",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "I'm OK, thank you for offering."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Sorry, I'm not very strong."
+                      },
+                      {
+                        "label": "C",
+                        "text": "I don't know about that, I'm afraid."
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 220.7,
+              "checkEnd": 230.2
+            }
+          },
+          {
+            "title": "The Film Review Programme",
+            "instruction": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write **ONE WORD and / or A NUMBER** for each answer.",
+            "text": "# THE FILM REVIEW PROGRAMME\n\n**This week's reviews**\n\n- The film *Jungle Fever* is a [[cartoon]] about a family of tigers.\n- Actor Steve Wills plays a [[chef]] in his new film, *Call It*.\n- *Swim!* is about a man who wants to swim in a local [[lake]].\n\n**Competition for listeners**\n\n- Listeners can enter an online quiz at www.[[moviesgalore]].co.uk.\n- Winners will receive [[restaurant]] tickets.\n- Entries must be received on [[28th January/January 28th/28 January/January 28/28th of January/the 28th of January]] by 2 p.m.",
+            "blocks": [],
+            "timing": {
+              "start": 230.2,
+              "end": 533.7,
+              "checkEnd": 536.7
+            }
+          },
+          {
+            "title": "Things they were relieved about",
+            "instruction": "You will hear people talking about things they were relieved about. Match each speaker with what they say (**A–F**). There are **TWO EXTRA** options you do not need.",
+            "options_title": "Relief",
+            "options": [
+              {
+                "label": "A",
+                "text": "Finding an object"
+              },
+              {
+                "label": "B",
+                "text": "Passing an exam"
+              },
+              {
+                "label": "C",
+                "text": "Seeing someone again"
+              },
+              {
+                "label": "D",
+                "text": "Escaping punishment"
+              },
+              {
+                "label": "E",
+                "text": "Winning a match"
+              },
+              {
+                "label": "F",
+                "text": "Avoiding injury"
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Speaker 1",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 2",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 3",
+                    "answer": "A"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 4",
+                    "answer": "F"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 536.7,
+              "end": 932.1,
+              "checkEnd": 934.6
+            }
+          },
+          {
+            "title": "Plan of the renovated factory complex",
+            "instruction": "You will hear someone giving a talk. Label the places (19–23) on the plan (**A–I**). Some options are extra and you do not need to use them.",
+            "image": "marathon-d27-map.jpg",
+            "options": [
+              {
+                "label": "A",
+                "text": ""
+              },
+              {
+                "label": "B",
+                "text": ""
+              },
+              {
+                "label": "C",
+                "text": ""
+              },
+              {
+                "label": "D",
+                "text": ""
+              },
+              {
+                "label": "E",
+                "text": ""
+              },
+              {
+                "label": "F",
+                "text": ""
+              },
+              {
+                "label": "G",
+                "text": ""
+              },
+              {
+                "label": "H",
+                "text": ""
+              },
+              {
+                "label": "I",
+                "text": ""
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Conference centre",
+                    "answer": "I"
+                  },
+                  {
+                    "type": "match",
+                    "text": "New office space",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Stores",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Finance",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Cafe",
+                    "answer": "E"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 934.6,
+              "end": 1304.2,
+              "checkEnd": 1308.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9287ca4e-2115-5a24-95d3-dbfd9d08ec03",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 4–5 (Day 28)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d28p45"
+        },
+        "qstart": 21,
+        "parts": [
+          {
+            "title": "Emily",
+            "text": "Emily woke up before her alarm went off and knew instantly something wasn’t quite right in the house. Bailey, her chocolate-coloured pet Labrador, should have been there at the bedroom door demanding food but there was no sound of him. She decided to get up and go and see where he was. It felt cold in the hall but she knew she had left the heating on last night. As she walked down the stairs she heard a noise in the kitchen; the strange feeling that something was wrong was getting stronger. What was going on? She got to the bottom of the stairs and opened the door to the living room, which led to the kitchen. Why was the door closed? She always left it open. Bailey was nowhere to be seen and his toys, which were usually all over the living room floor, were in a neat pile in the corner next to his basket. Had they been there when she had gone to bed last night? She couldn’t remember.\n\nShe walked into the kitchen and turned the light on, it didn’t work, nothing happened. She stood very still and listened, nothing. There wasn’t a sound. That was really strange; she lived in the middle of a busy city, there were always people around. She woke up to the sound of traffic, car horns, police cars, her neighbours shouting in the house next door, how could there be silence at 8 o’clock on a Friday morning? She went back into the living room and turned the TV on, but again nothing happened. She went back into the kitchen and looked out of the window; it was a bright clear day. The back door was shut but when she tried the handle she realised it was unlocked. She walked out into the tiny back garden and opened the back gate; still nothing, not a sound and no sign of Bailey. She called him but he didn’t come. She went back into the house and what she realised she should have done as soon as she got up and called her mother. But there was no answer. She called her boyfriend but his mobile was switched off and she got the answer phone message. She tried a couple of other numbers but with equal success. She sat down on the sofa and thought about what she could do. She couldn’t decide if she should stay at home or go out and find someone. Just as she decided the best thing would be to stay at home and wait, there was a loud banging on the front door. She jumped up and ran to the door. “Who is it?” she shouted through the door. “It’s me,” came the reply. But she had no idea who “me” was. She didn’t want to open the door until she was sure she knew who it was, not with all the other strange things that were happening this morning, and she didn’t want to shout through the thick front door, so she walked back into the living room and tried to look through the front window to see who was standing at the front door. It was a man but she couldn’t make out who he was; he didn’t look familiar. He was tall and was wearing a big coat with a hood over his head. Just as she was thinking of running out the back door she saw that the man had Bailey with him, and Bailey seemed quite happy, which meant that the man had to be someone he knew and liked; he would have been barking otherwise. She still wasn’t taking any chances though; she put the safety latch on the door and opened it just enough to see who was there. She was instantly relieved; it was her brother, who lived just a few streets away. She opened the door all the way and let him in. As he walked through the door he was almost knocked over by Bailey jumping up and looking more pleased than ever to see her. “So what’s going on?” she asked her brother. He looked at her as if she was stupid. “Haven’t you heard?”",
+            "blocks": [
+              {
+                "instruction": "Questions 21–24. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "What was Emily’s first clue that something was unusual that morning?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "The living room door was wide open."
+                      },
+                      {
+                        "label": "B",
+                        "text": "Bailey wasn’t at her bedroom door demanding food."
+                      },
+                      {
+                        "label": "C",
+                        "text": "She heard loud music in the kitchen."
+                      },
+                      {
+                        "label": "D",
+                        "text": "The central heating had stopped working."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Which detail in the text shows Emily is surprised by the total silence?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "She lives in a remote countryside area."
+                      },
+                      {
+                        "label": "B",
+                        "text": "She expected more noise in a busy city on a Friday morning."
+                      },
+                      {
+                        "label": "C",
+                        "text": "There were normally no cars or people around at that time."
+                      },
+                      {
+                        "label": "D",
+                        "text": "She woke up much earlier than usual."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "How did Emily discover there was probably no electricity?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "She tried to put the heating on and it didn’t work."
+                      },
+                      {
+                        "label": "B",
+                        "text": "The lights wouldn’t turn on in the kitchen."
+                      },
+                      {
+                        "label": "C",
+                        "text": "She turned on the TV and only got static."
+                      },
+                      {
+                        "label": "D",
+                        "text": "She tried using the house phone and it went dead."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Why did Emily decide to open the front door in the end?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "She heard her brother’s voice clearly when he called."
+                      },
+                      {
+                        "label": "B",
+                        "text": "She realized Bailey was calmly standing next to the man."
+                      },
+                      {
+                        "label": "C",
+                        "text": "The man at the door threatened to break it down."
+                      },
+                      {
+                        "label": "D",
+                        "text": "She remembered she had invited someone to visit."
+                      }
+                    ],
+                    "answer": "B"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 25–29. Do the statements agree with the information in the text? Choose **True, False or Not Given**.",
+                "questions": [
+                  {
+                    "type": "tfng",
+                    "text": "Emily finds Bailey's toys lying scattered around the living room floor.",
+                    "answer": "False"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Emily attempts several phone calls but cannot get through to anyone.",
+                    "answer": "True"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "The text states that Emily's mother left her a message on the voicemail.",
+                    "answer": "Not Given"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "The stranger at the door turns out to be Emily's brother.",
+                    "answer": "True"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Emily had locked the back door before going to bed.",
+                    "answer": "Not Given"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "The Impact of Artificial Intelligence on Modern Society",
+            "text": "Artificial Intelligence (AI) is transforming countless aspects of contemporary life. Defined as the simulation of human intelligence by machines, AI encompasses a wide range of technologies that enable systems to interpret data, recognize patterns, solve problems, and even mimic human conversation. Although AI has existed as a concept since the 1950s, it is only in recent decades that technological advances have allowed it to move from theory to widespread application.\n\nToday, AI is often categorized into two broad types: narrow AI and artificial general intelligence (AGI). Narrow AI, also known as weak AI, is designed to handle a single task — such as voice recognition, fraud detection, or recommending films — and is currently the dominant form of AI. By contrast, AGI, which remains a subject of ongoing research, would possess the capacity to perform any intellectual task that a human can, including abstract reasoning and emotional understanding.\n\nCentral to the progress of AI is machine learning, a technique that allows algorithms to \"learn\" from vast datasets without being explicitly programmed. Within machine learning, deep learning — involving complex artificial neural networks modelled after the human brain — has achieved remarkable success, especially in areas like medical imaging, language translation, and autonomous vehicles.\n\nThe advantages of AI are indisputable. In medicine, AI assists in diagnosing illnesses at earlier stages than traditional methods often allow. In finance, predictive algorithms help companies manage risk and optimize investment strategies. Furthermore, AI-driven automation has boosted productivity across industries. However, the rapid advancement of AI has also prompted serious concerns. Job displacement, particularly in sectors such as manufacturing and administrative work, poses a significant societal challenge. Moreover, the misuse of AI in surveillance, deepfake technology, and algorithmic bias in decision-making has raised urgent ethical questions.\n\nEthical considerations are becoming central to the discourse surrounding AI. One major issue is the inherent bias that can arise when AI systems are trained on unrepresentative or prejudiced data. Another area of anxiety is the development of autonomous weapons, which could make lethal decisions without human oversight. Policymakers and tech leaders are now calling for global frameworks to regulate AI development and use, to ensure that these powerful tools are harnessed responsibly.\n\nLooking ahead, many experts argue that AI, if governed ethically, holds the potential to address major global challenges. From predicting environmental disasters to personalizing education, AI could play a key role in improving life worldwide. Nevertheless, ensuring that the benefits of AI are distributed equitably remains a crucial objective.\n\nIn summary, while artificial intelligence offers extraordinary opportunities for progress, it also introduces complex risks that society must carefully navigate. A balanced approach, combining innovation with thoughtful regulation, is essential for AI to truly serve humanity.",
+            "blocks": [
+              {
+                "instruction": "Questions 30–33. Complete the sentences. Write **ONE WORD** from the text for each answer.",
+                "questions": [
+                  {
+                    "type": "fill",
+                    "text": "AI is often divided into narrow AI and ___, which refers to systems capable of performing a wide range of human-like tasks.",
+                    "answer": "AGI/artificial general intelligence"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "Deep learning uses ___ networks inspired by the structure of the human brain to achieve high performance.",
+                    "answer": "neural"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "The inappropriate use of AI in creating deceptive media such as ___ has sparked ethical concerns.",
+                    "answer": "bias/deepfake/deepfakes"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "AI-powered tools can assist in detecting illnesses much ___ than conventional diagnostic methods.",
+                    "answer": "earlier"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 34–35. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "According to the text, what is a primary distinction between narrow AI and artificial general intelligence (AGI)?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Narrow AI can perform various human activities while AGI is limited to one task."
+                      },
+                      {
+                        "label": "B",
+                        "text": "AGI remains largely theoretical, whereas narrow AI is commonly applied today."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Narrow AI involves emotional understanding, unlike AGI."
+                      },
+                      {
+                        "label": "D",
+                        "text": "AGI has replaced narrow AI in most industries."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "What is one major societal challenge linked to the rise of AI mentioned in the text?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "AI systems have completely eliminated the need for human labor."
+                      },
+                      {
+                        "label": "B",
+                        "text": "The regulation of AI technologies has already been globally standardized."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Automation driven by AI may result in widespread loss of employment."
+                      },
+                      {
+                        "label": "D",
+                        "text": "Financial institutions have rejected the use of AI for investment management."
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "boost": "oshirmoq",
+          "workshops": "amaliy mashg'ulotlar",
+          "nutrition": "oziqlanish",
+          "entrepreneurs": "tadbirkorlar",
+          "injury prevention": "jarohatning oldini olish",
+          "internship": "amaliyot",
+          "transformation": "o'zgarish",
+          "remote areas": "chekka hududlar",
+          "self-directed": "mustaqil",
+          "proactive": "tashabbuskor",
+          "digital divide": "raqamli tengsizlik",
+          "feedback": "fikr-mulohaza",
+          "enrol": "ro'yxatdan o'tmoq",
+          "labrador": "labrador (it zoti)",
+          "latch": "zulf",
+          "hood": "kapyushon",
+          "artificial intelligence": "sun'iy intellekt",
+          "simulation": "taqlid",
+          "algorithms": "algoritmlar",
+          "neural networks": "neyron tarmoqlar",
+          "surveillance": "kuzatuv",
+          "bias": "tarafkashlik",
+          "autonomous": "avtonom",
+          "displacement": "siqib chiqarish",
+          "equitably": "adolatli",
+          "regulate": "tartibga solmoq",
+          "deceptive": "aldamchi"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "5dcb78fe-0057-56a7-b5bd-7e4d381a331e",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 5–6 (Day 28)",
+      "duration_min": 15,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d28"
+        },
+        "audio_url": "marathon-d28-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Three extracts",
+            "instruction": "You will hear three extracts. Choose the correct answer (**A, B or C**) for each question (24–29).",
+            "blocks": [
+              {
+                "instruction": "Extract One",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "The cause of the problem is that Mike…",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "doesn't like walking."
+                      },
+                      {
+                        "label": "B",
+                        "text": "doesn't like fishing."
+                      },
+                      {
+                        "label": "C",
+                        "text": "prefers being busy."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Mary accepts Mike's suggestion about going to Barcelona, because she…",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "thinks it's an ideal place."
+                      },
+                      {
+                        "label": "B",
+                        "text": "is willing to compromise."
+                      },
+                      {
+                        "label": "C",
+                        "text": "wants to go there herself."
+                      }
+                    ],
+                    "answer": "B"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Two",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "The two speakers are…",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "colleagues in an office."
+                      },
+                      {
+                        "label": "B",
+                        "text": "fellow teachers in a school."
+                      },
+                      {
+                        "label": "C",
+                        "text": "a teacher and a businessman."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "The woman's opinion of her current job is that it…",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "isn't satisfying."
+                      },
+                      {
+                        "label": "B",
+                        "text": "is enjoyable."
+                      },
+                      {
+                        "label": "C",
+                        "text": "pays poorly."
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Three",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "The speakers did not meet because…",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "he didn't send the message."
+                      },
+                      {
+                        "label": "B",
+                        "text": "he didn't have his phone with him."
+                      },
+                      {
+                        "label": "C",
+                        "text": "she didn't receive his message in time."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "The man started the conversation to…",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "make a suggestion."
+                      },
+                      {
+                        "label": "B",
+                        "text": "complain about something."
+                      },
+                      {
+                        "label": "C",
+                        "text": "explain how his mobile works."
+                      }
+                    ],
+                    "answer": "B"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 337.5,
+              "checkEnd": 339.0
+            }
+          },
+          {
+            "title": "Hand knitting",
+            "instruction": "You will hear part of a lecture. For each question, fill in the missing information in the numbered space. Write **ONE WORD** for each answer.",
+            "text": "# HAND KNITTING\n\n**Interest in knitting**\n\n- Knitting has a long history around the world.\n- We imagine someone like a [[grandmother/grandma/granny]] knitting.\n- A [[decade]] ago, knitting was expected to disappear.\n- The number of knitting classes is now increasing.\n- People are buying more [[equipment]] for knitting nowadays.\n\n**Benefits of knitting**\n\n- gives support in times of [[economic/financial]] difficulty\n- requires only [[basic]] skills and little money to start\n- reduces stress in a busy life\n\n**Early knitting**\n\n- The origins are not known.\n- Findings show early knitted items to be [[round/rounded/circular]] in shape.\n- The first needles were made of natural materials such as wood and bone.\n- Early yarns felt rough to touch.",
+            "blocks": [],
+            "timing": {
+              "start": 339.0,
+              "end": 856.2,
+              "checkEnd": 861.2
+            }
+          }
+        ],
+        "qstart": 24
+      }
     }
   ]
 }
