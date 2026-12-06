@@ -1481,6 +1481,69 @@
           "images": []
         }
       ]
+    },
+    {
+      "day": 29,
+      "title": "Telegram, kasblar va stress",
+      "focus": "Mavzu: Telegram, ish tanlash, stress; Listening: markaziy muzey, suratga olish, Branley qal'asi xaritasi; Writing: Task 1.1 va 1.2 (muzey kirish haqi)",
+      "tasks": [
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Reading · Part 1–3 (1–20)",
+          "minutes": 30,
+          "ref": "253aa181-62ab-5993-88b6-7763bfc590ee"
+        },
+        {
+          "id": "listening",
+          "type": "listening",
+          "title": "Listening · Part 1–4 (1–23)",
+          "minutes": 20,
+          "ref": "01a1c8fa-a18d-5bee-a8d1-c509b14efca0"
+        },
+        {
+          "id": "writing",
+          "type": "writing",
+          "title": "Writing · Task 1.1 (do'stga xat, ~50 so'z)",
+          "minutes": 10,
+          "ref": "fd7e579b-aea2-5c46-bfb9-9ba6cf0dd9d8"
+        },
+        {
+          "id": "writing2",
+          "type": "writing",
+          "title": "Writing · Task 1.2 (rasmiy xat, AI tekshiradi)",
+          "minutes": 20,
+          "ref": "59b16edf-b970-5a4a-a910-46baa2d62648"
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "title": "Tuz tarixi, Mars va ob-havo prognozi",
+      "focus": "Mavzu: tuz tarixi, Mars; Listening: uch ekstrakt, ob-havo prognozi tarixi; Writing: Task 2 (muzeylar va davlat mablag'i)",
+      "tasks": [
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Reading · Part 4–5 (21–35)",
+          "minutes": 30,
+          "ref": "fc2a69e3-c78d-5fb4-b4fb-4507e4e769c3"
+        },
+        {
+          "id": "listening",
+          "type": "listening",
+          "title": "Listening · Part 5–6 (24–35)",
+          "minutes": 17,
+          "ref": "8bc58eeb-5a03-5996-a959-f260c4481100"
+        },
+        {
+          "id": "writing",
+          "type": "writing",
+          "title": "Writing · Task 2 (esse, AI tekshiradi)",
+          "minutes": 35,
+          "ref": "b3137964-574a-572a-864f-e5e4d19bddbb"
+        }
+      ]
     }
   ],
   "writing": [
@@ -1715,6 +1778,30 @@
       "min_words": 180,
       "max_words": 0,
       "prompt": "Environmental protection should be the responsibility of politicians, not individuals as individuals can do too little.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include relevant examples.\n\nWrite 180–200 words."
+    },
+    {
+      "id": "fd7e579b-aea2-5c46-bfb9-9ba6cf0dd9d8",
+      "kind": "multilevel",
+      "title": "Marathon D29 · Task 1.1 — Informal letter (museum entry fee)",
+      "min_words": 40,
+      "max_words": 0,
+      "prompt": "You received this letter from the City Museum:\n\n\"Dear Visitor,\nFrom the first of next month, the City Museum will charge adults an entry fee of 15,000 so'm. Children, students and visitors over sixty will continue to enter free of charge. The money will be used to repair the roof of the main hall and to open two rooms that have been closed for three years.\nThe museum has been free for forty years, so we understand that this is a big change. Please send us your views before the new rule begins.\nYours faithfully,\nThe Museum Director\"\n\nWrite a letter to your friend, who often visits the museum with you, telling them about the new entry fee, giving your opinion, and suggesting what you could do about it.\n\nWrite 50–70 words."
+    },
+    {
+      "id": "59b16edf-b970-5a4a-a910-46baa2d62648",
+      "kind": "multilevel",
+      "title": "Marathon D29 · Task 1.2 — Formal letter (museum entry fee)",
+      "min_words": 120,
+      "max_words": 0,
+      "prompt": "You received this letter from the City Museum:\n\n\"Dear Visitor,\nFrom the first of next month, the City Museum will charge adults an entry fee of 15,000 so'm. Children, students and visitors over sixty will continue to enter free of charge. The money will be used to repair the roof of the main hall and to open two rooms that have been closed for three years.\nThe museum has been free for forty years, so we understand that this is a big change. Please send us your views before the new rule begins.\nYours faithfully,\nThe Museum Director\"\n\nWrite a letter to the museum director expressing your views on the new entry fee and suggesting other ways the museum could raise the money it needs.\n\nWrite 120–150 words."
+    },
+    {
+      "id": "b3137964-574a-572a-864f-e5e4d19bddbb",
+      "kind": "multilevel",
+      "title": "Marathon D30 · Task 2 — Museums and public money (discussion essay)",
+      "min_words": 180,
+      "max_words": 0,
+      "prompt": "Choose ONE of the two topics (Variant A or Variant B).\n\nVariant A\nSome people believe that museums and art galleries should be free for everyone, while others argue that visitors should pay so that these places can look after their collections properly.\nPost your response, discussing both views and giving reasons and examples.\n\nVariant B\nSome people think that governments should spend public money on protecting old buildings and museums, while others believe that this money would do more good if it were spent on schools and hospitals.\nPost your response, discussing both views and giving reasons and examples.\n\nWrite 180–200 words."
     }
   ]
 }
