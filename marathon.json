@@ -1514,6 +1514,20 @@
           "title": "Writing · Task 1.2 (rasmiy xat, AI tekshiradi)",
           "minutes": 20,
           "ref": "59b16edf-b970-5a4a-a910-46baa2d62648"
+        },
+        {
+          "id": "speaking",
+          "type": "speaking",
+          "title": "Speaking · Part 1.1 (savollar)",
+          "minutes": 4,
+          "note": "Har bir savolga 30 soniya. Tayyorgarliksiz.",
+          "questions": [
+            "Part 1.1 — Do you often visit museums or galleries? Why or why not?",
+            "Part 1.1 — What kind of job would you like to do in the future?",
+            "Part 1.1 — How do you usually keep in touch with your friends and family?",
+            "Part 1.1 — What do you do to relax when you feel stressed?"
+          ],
+          "images": []
         }
       ]
     },
@@ -1542,6 +1556,25 @@
           "title": "Writing · Task 2 (esse, AI tekshiradi)",
           "minutes": 35,
           "ref": "b3137964-574a-572a-864f-e5e4d19bddbb"
+        },
+        {
+          "id": "speaking2",
+          "type": "speaking",
+          "title": "Speaking · Part 2 + Part 3",
+          "minutes": 8,
+          "note": "Part 2: 1 daqiqa tayyorgarlik, 1–2 daqiqa gapiring (barcha savollarga bitta hikoyada). Part 3: «Museums should be free for everyone.» — 1 daqiqa tayyorgarlik, 2 daqiqa: ikki tomonni muhokama qiling va fikringizni ayting.",
+          "questions": [
+            "Part 2 — Describe a museum or an interesting place you visited.",
+            "Part 2 — What did you see or do there, and who did you go with?",
+            "Part 2 — Explain why you would (or would not) recommend this place to other people.",
+            "Part 3 · FOR — Free entry lets people of all incomes enjoy culture and history.",
+            "Part 3 · FOR — More children and students would learn from museums.",
+            "Part 3 · FOR — Museums are part of national heritage, so everyone has the right to see them.",
+            "Part 3 · AGAINST — Museums need money to repair buildings and look after their collections.",
+            "Part 3 · AGAINST — Free entry can make places too crowded and spoil the visit.",
+            "Part 3 · AGAINST — Taxpayers should not have to pay for things many people never use."
+          ],
+          "images": []
         }
       ]
     }
