@@ -1577,6 +1577,102 @@
           "images": []
         }
       ]
+    },
+    {
+      "day": 31,
+      "title": "Jamoat transporti, muzeylar va Antarktida",
+      "focus": "Mavzu: jamoat transporti, muzey tanlash, Antarktida; Listening: air balloon, kiyim xaridi, Granford xaritasi; Writing: Task 1.1 va 1.2 (avtobus o'zgarishlari)",
+      "tasks": [
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Reading · Part 1–3 (1–20)",
+          "minutes": 30,
+          "ref": "45d52dae-8df6-552e-8aa5-b1ad9182e5ba"
+        },
+        {
+          "id": "listening",
+          "type": "listening",
+          "title": "Listening · Part 1–4 (1–23)",
+          "minutes": 20,
+          "ref": "2b5c516d-365b-5e49-b7ab-35f22d179f91"
+        },
+        {
+          "id": "writing",
+          "type": "writing",
+          "title": "Writing · Task 1.1 (do'stga xat, ~50 so'z)",
+          "minutes": 10,
+          "ref": "79c087eb-05e2-571c-8fd1-340a66a24e61"
+        },
+        {
+          "id": "writing2",
+          "type": "writing",
+          "title": "Writing · Task 1.2 (rasmiy xat, AI tekshiradi)",
+          "minutes": 20,
+          "ref": "b3c57aa1-eb59-529b-9379-619082285539"
+        },
+        {
+          "id": "speaking",
+          "type": "speaking",
+          "title": "Speaking · Part 1.1 (savollar)",
+          "minutes": 4,
+          "note": "Har bir savolga 30 soniya. Tayyorgarliksiz.",
+          "questions": [
+            "Part 1.1 — How do you usually travel around your city?",
+            "Part 1.1 — Do you prefer buses, trains or taxis? Why?",
+            "Part 1.1 — Which museum or interesting place do you like visiting?",
+            "Part 1.1 — What would you like to know about faraway places like Antarctica?"
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "day": 32,
+      "title": "Qalam tarixi, reklama va dodo qushi",
+      "focus": "Mavzu: qalam tarixi, reklama; Listening: uch ekstrakt, dodo qushining yo'q bo'lishi; Writing: Task 2 (reklama)",
+      "tasks": [
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Reading · Part 4–5 (21–35)",
+          "minutes": 30,
+          "ref": "c97c9a0d-aaf2-5eea-b6d3-b89ee9321406"
+        },
+        {
+          "id": "listening",
+          "type": "listening",
+          "title": "Listening · Part 5–6 (24–35)",
+          "minutes": 17,
+          "ref": "bf4a7c2e-b8f9-5092-8a6b-141bdaa443bf"
+        },
+        {
+          "id": "writing",
+          "type": "writing",
+          "title": "Writing · Task 2 (esse, AI tekshiradi)",
+          "minutes": 35,
+          "ref": "6be5cfa9-296f-5187-9cb3-1f82ea56d3c8"
+        },
+        {
+          "id": "speaking2",
+          "type": "speaking",
+          "title": "Speaking · Part 2 + Part 3",
+          "minutes": 8,
+          "note": "Part 2: 1 daqiqa tayyorgarlik, 1–2 daqiqa gapiring (barcha savollarga bitta hikoyada). Part 3: «Advertising does more harm than good.» — 1 daqiqa tayyorgarlik, 2 daqiqa: ikki tomonni muhokama qiling va fikringizni ayting.",
+          "questions": [
+            "Part 2 — Describe an advertisement that you remember well.",
+            "Part 2 — Where did you see or hear it, and what was it about?",
+            "Part 2 — Explain why it was memorable or whether it made you buy something.",
+            "Part 3 · FOR — Advertising can make people buy things they do not need.",
+            "Part 3 · FOR — Children are easily influenced by adverts.",
+            "Part 3 · FOR — Adverts collect personal data and threaten our privacy.",
+            "Part 3 · AGAINST — Advertising tells us what products and services exist.",
+            "Part 3 · AGAINST — Adverts pay for free media, websites and apps.",
+            "Part 3 · AGAINST — Advertising creates jobs and helps businesses grow."
+          ],
+          "images": []
+        }
+      ]
     }
   ],
   "writing": [
@@ -1835,6 +1931,30 @@
       "min_words": 180,
       "max_words": 0,
       "prompt": "Choose ONE of the two topics (Variant A or Variant B).\n\nVariant A\nSome people believe that museums and art galleries should be free for everyone, while others argue that visitors should pay so that these places can look after their collections properly.\nPost your response, discussing both views and giving reasons and examples.\n\nVariant B\nSome people think that governments should spend public money on protecting old buildings and museums, while others believe that this money would do more good if it were spent on schools and hospitals.\nPost your response, discussing both views and giving reasons and examples.\n\nWrite 180–200 words."
+    },
+    {
+      "id": "79c087eb-05e2-571c-8fd1-340a66a24e61",
+      "kind": "multilevel",
+      "title": "Marathon D31 · Task 1.1 — Informal letter (bus changes)",
+      "min_words": 40,
+      "max_words": 0,
+      "prompt": "You received this message from your city's public transport company:\n\n\"Dear Passenger,\nFrom the first of next month, the number 12 bus will stop running after 8 p.m. and ticket prices will rise by 20 per cent. The company says that fewer people use the evening service and that the extra money will pay for new electric buses.\nWe would like to hear what our passengers think before the changes begin.\nYours faithfully,\nThe Transport Manager\"\n\nWrite a letter to your friend, who travels on the number 12 bus with you, telling them about the changes, giving your opinion, and suggesting what you could do.\n\nWrite 50–70 words."
+    },
+    {
+      "id": "b3c57aa1-eb59-529b-9379-619082285539",
+      "kind": "multilevel",
+      "title": "Marathon D31 · Task 1.2 — Formal letter (bus changes)",
+      "min_words": 120,
+      "max_words": 0,
+      "prompt": "You received this message from your city's public transport company:\n\n\"Dear Passenger,\nFrom the first of next month, the number 12 bus will stop running after 8 p.m. and ticket prices will rise by 20 per cent. The company says that fewer people use the evening service and that the extra money will pay for new electric buses.\nWe would like to hear what our passengers think before the changes begin.\nYours faithfully,\nThe Transport Manager\"\n\nWrite a letter to the Transport Manager expressing your views on the changes and suggesting other ways the company could pay for new buses.\n\nWrite 120–150 words."
+    },
+    {
+      "id": "6be5cfa9-296f-5187-9cb3-1f82ea56d3c8",
+      "kind": "multilevel",
+      "title": "Marathon D32 · Task 2 — Advertising (discussion essay)",
+      "min_words": 180,
+      "max_words": 0,
+      "prompt": "Choose ONE of the two topics (Variant A or Variant B).\n\nVariant A\nSome people think advertising is useful because it informs people about products and pays for media, while others believe it makes people buy things they do not need.\nPost your response, discussing both views and giving reasons and examples.\n\nVariant B\nSome people believe that advertising aimed at children should be banned, while others think parents, not the law, should decide what children see.\nPost your response, discussing both views and giving reasons and examples.\n\nWrite 180–200 words."
     }
   ]
 }
