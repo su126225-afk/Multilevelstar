@@ -48171,6 +48171,1028 @@
         ],
         "qstart": 24
       }
+    },
+    {
+      "id": "c856ee11-d36f-5d2f-bba5-6b65b3095452",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 1–3 (Day 33)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d33p123"
+        },
+        "parts": [
+          {
+            "title": "The Internet: a friend or an enemy?",
+            "instruction": "Read the text. Fill in each gap with **ONE WORD**. You must use a word which is somewhere in the rest of the text.",
+            "text": "The Internet is an important part of our life now. It helps pupils a lot with their homework. If you want to make a school project, you can surf the net and get information on any topic. Doing shopping, booking tickets, watching popular YouTube videos, sharing interesting ideas, chatting, downloading music are the things you can do online. Can you live without the [[Internet]]? It seems you can do everything in the net. But is it good to spend too much time in the Internet?\n\nFor today's teenagers there is practically no line between [[virtual]] and real world communication. Most teenagers even prefer virtual [[communication]] than face-to-face communication. It can be common to use it too many hours each day. They may say that the Internet is more important than watching TV, having a car, or even getting washed. They chat online, make friends online, play games online, in fact, they live online!\n\nChildren sometimes have \"friends\" on Facebook, but these are not real friends. [[Real]] friends are people you can see face-to-face. Two or three real friends are better than 200 Facebook \"friends\" that you never see. Finally, some people online can be criminals. They are bad [[people]] and they use the Internet to try to be your friends to trick you. They may want personal information such as your photos or home address.\n\nThe children become Internet-addicted. Internet addiction is like an illness, and every [[illness]] has its symptoms.",
+            "blocks": []
+          },
+          {
+            "title": "Choosing a Hotel",
+            "options_title": "Situations A–J",
+            "options": [
+              {
+                "label": "A",
+                "text": "You want to spend a holiday near the beach."
+              },
+              {
+                "label": "B",
+                "text": "You are looking for an inexpensive hotel to stay."
+              },
+              {
+                "label": "C",
+                "text": "You are looking for a hotel with a sports centre."
+              },
+              {
+                "label": "D",
+                "text": "You are newly married and looking for a hotel to spend your honeymoon."
+              },
+              {
+                "label": "E",
+                "text": "You are a bookworm person and searching for a hotel to stay."
+              },
+              {
+                "label": "F",
+                "text": "You are searching for a luxury hotel but don't mind getting a discount for it."
+              },
+              {
+                "label": "G",
+                "text": "You are looking for a hotel which offers a gym for free of charge."
+              },
+              {
+                "label": "H",
+                "text": "You are searching for a quite old hotel for your company meetings."
+              },
+              {
+                "label": "I",
+                "text": "This is the most expensive hotel compared with other."
+              },
+              {
+                "label": "J",
+                "text": "You are looking for a hotel with special offers."
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "Read the texts 7–14 and the statements A–J. Match each text to the situation it fits. Each statement can be used **once only**; **two** are not needed.",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Capsule hotel in JAPAN Capsule hotel provides cheap, basic overnight accommodation for guests who do not require or who cannot afford expensive rooms offered by more conventional hotels.",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Airlinge Hotel. Perfect place for a romantic, charming vacation. It is a modern, elegant hotel overlooking the sea, in the enchanting setting of Taomina and the Lonian Sea. We will be more than happy to see you our hotel.",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "ELEGANT hotel. What we have offer you • Air conditioned rooms • 3 large swimming pool • Built-in restaurant • Jacuzi and sauna • Fitness center and gym",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "PREMIUM hotel A hotel is an establishment that provides paid lodging on a short-term basis. Facilities provided inside a hotel room may range from a modestquality mattress in a small room to large suites with bigger. They offer 20 percent discount for its guests",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "KING’S HEAD HOTEL Entirely rebuilt and decorated. The most up-to date hotel but there are many antiques that guests to see. The restaurant is available after 4 p.m for meetings, banquets, smoking concerts. To find about opening days, please contact to the manager.",
+                    "answer": "H"
+                  },
+                  {
+                    "type": "match",
+                    "text": "NEW YORK HOTEL Our hetel offers you ; • FREE WELCOME DRINK UPON CHECK IN • FREE 30 MINUTES FOOT OR HEAD MASSAGE • FREE WIFI CONNECTION • FREE 1 HOUR USE OF GYM",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "UNIVERSAL RESIDENCE HOTEL. Welcome to Universal Residence hotel, where exceptional experiences await. We have modern amenities and a huge library for booklovers. You can use this library 24/7. It is free of charge too.",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Grand HOTEL The fivestar beach hotel. Online reservation is available on our website. We are mostly in great demand, so if you want to visit us, please be quick because the seats are reserved very quickly",
+                    "answer": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Stress",
+            "text": "## Paragraph I\n\nDespite its bad reputation, stress historically had a vital role to play. Commonly referred to as the ‘fight or flight’ mode, the sudden release of stress hormones like adrenalin and cortisol causes the heart to beat faster, airways to dilate and blood vessels to open up, all of which push the body towards optimal performance and, ultimately, survival. In the rest of the animal kingdom, this is still often the difference between life and death. As he springs off to freedom, the lucky gazelle who escapes the lion can thank this primal evolutionary response.\n\n## Paragraph II\n\nIn ordinary modern life, although we’re in little danger of being stalked by wild beasts down city streets, our bodies react to stress in the same ways. Experiencing anxiety, fear and stress is considered a normal part of life when it is occasional and temporary, such as feeling anxious and stressed before an exam or a job interview. It is when these acute reactions are prolonged or cannot be switched off, however, that serious physical, social and cognitive issues can result. In contrast to the normal everyday stress of modern life, chronic stress is a pathological state which can significantly interfere with daily living activities such as work, school and relationships, wreaking havoc on the body’s immune, metabolic and cardiovascular systems.\n\n## Paragraph III\n\nOf major concern is the impact on the brain. Researchers have found that the hippocampus, the control centre of memory and our ability to learn, can physically shrink in response to prolonged release of stress hormones like cortisol which result from chronic stress. Neurons in this area do not just get smaller, but actually die, which weakens the neural connections, affecting the way memories are organised and stored in the brain. A chronically stressed person would recognise this as a ‘brain fog’, and it also has ramifications for other areas such as creativity and adaptability.\n\n## Paragraph IV\n\nWhile this part of the brain gets smaller, another area, the amygdala, which is involved in processing emotions, can grow with chronic stress. Across species, a larger amygdala has been found to correlate with aggression and this, coupled with the weakened connection to the prefrontal cortex, the brain’s decision-making centre, can profoundly impact mood and behaviour. With the link between emotions and decision-making compromised, a person is much less able to stop and reflect, becoming instead reactive and short-fused. Think of the difference between being able to tolerate a screaming child and instead giving in to the desire to scream back.\n\n## Paragraph V\n\nIn the past, it was accepted that there was a limited number of neurons in the brain and as they died off as a result of ageing, stress or substance abuse, for instance, they were lost forever. It turns out, however, that this is not the case and that stem cells within the brain are actually able to create new neurons. In other words, lost neurons can be replaced. What makes this discovery even more powerful is the fact that replenishing neurons is rather straightforward. One of the most powerful stimulants for neuron growth is physical activity. So, in addition to its role in the reduction of stress hormones in the first place, and its ability to stimulate the release of endorphins, exercise has now been shown to contribute to the repair of the chronically stressed brain.\n\n## Paragraph VI\n\nChildren and youth often struggle with how to cope with stress. Youth can be particularly overwhelmed when their stress is connected to a traumatic event—like a natural disaster, family loss, school shootings, or community violence. Parents, caregivers, and educators can take steps to provide stability and support that help young people feel better. It is natural for children to worry when scary or stressful events happen in their lives. Talking to your children about these events can help put frightening information into a more balanced setting. Monitor what children see and hear about stressful events happening in their lives.",
+            "blocks": [
+              {
+                "instruction": "Choose the correct heading (A–H) for each paragraph (15–20). There are more headings than paragraphs, so **two** headings are not used.",
+                "options": [
+                  {
+                    "label": "A",
+                    "text": "How the old can help the young to get out of stress"
+                  },
+                  {
+                    "label": "B",
+                    "text": "Stress reduction in animals"
+                  },
+                  {
+                    "label": "C",
+                    "text": "Two types of stress"
+                  },
+                  {
+                    "label": "D",
+                    "text": "The fallout of the cell death"
+                  },
+                  {
+                    "label": "E",
+                    "text": "The best type of exercise"
+                  },
+                  {
+                    "label": "F",
+                    "text": "How stress can be useful"
+                  },
+                  {
+                    "label": "G",
+                    "text": "One reason behind bad tempers"
+                  },
+                  {
+                    "label": "H",
+                    "text": "Regrowing the brain with exercise"
+                  }
+                ],
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Paragraph I",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph II",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph III",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph IV",
+                    "answer": "G"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph V",
+                    "answer": "H"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Paragraph VI",
+                    "answer": "A"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "virtual": "virtual, onlayn",
+          "criminals": "jinoyatchilar",
+          "addicted": "qaram, bog'langan",
+          "symptoms": "alomatlar",
+          "capsule": "kapsula",
+          "overlooking": "...ga qarab turgan",
+          "antiques": "antiqa buyumlar",
+          "banquets": "ziyofatlar",
+          "amenities": "qulayliklar",
+          "honeymoon": "asal oyi",
+          "adrenalin": "adrenalin",
+          "cortisol": "kortizol",
+          "chronic": "surunkali",
+          "hippocampus": "gippokamp",
+          "amygdala": "amigdala",
+          "prefrontal cortex": "peshona oldi po'stlog'i",
+          "neurons": "neyronlar",
+          "stem cells": "ildiz hujayralar",
+          "endorphins": "endorfinlar",
+          "indigenous": "mahalliy aholi",
+          "passed down": "avloddan avlodga o'tgan",
+          "remedies": "davolash vositalari",
+          "flax": "zig'ir",
+          "splint": "shina",
+          "colonization": "mustamlakachilik",
+          "ineffectual": "samarasiz",
+          "resurgence": "qayta jonlanish",
+          "ailments": "kasalliklar",
+          "multitasking": "bir vaqtda bir necha ish qilish",
+          "simultaneously": "bir vaqtning o'zida",
+          "stimuli": "ogohlantiruvchilar",
+          "sensors": "sensorlar",
+          "cortex": "po'stloq"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "b0bb9a06-2ae3-5db9-b8f3-b8b7c39cf234",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 1–4 (Day 33)",
+      "duration_min": 20,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d33"
+        },
+        "audio_url": "marathon-d33-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Choose the correct reply",
+            "instruction": "You will hear some sentences. You will hear each sentence **twice**. Choose the best reply to each sentence (**A, B or C**).",
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 1",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "No, I don't need it"
+                      },
+                      {
+                        "label": "B",
+                        "text": "I don't know maybe, tomorrow"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Oh, that's a pity."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 2",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Because I thought you were busy"
+                      },
+                      {
+                        "label": "B",
+                        "text": "It was an incurable disease"
+                      },
+                      {
+                        "label": "C",
+                        "text": "It's OK thanks - I'm fine."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 3",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "It is too hot to drink"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Let's try it."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Sure, I'll do it now."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 4",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "You're welcome."
+                      },
+                      {
+                        "label": "B",
+                        "text": "That's a good idea."
+                      },
+                      {
+                        "label": "C",
+                        "text": "They'd love to do it."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 5",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "That would be great."
+                      },
+                      {
+                        "label": "B",
+                        "text": "OK - it doesn't matter."
+                      },
+                      {
+                        "label": "C",
+                        "text": "It's no problem - I'll be all right."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 6",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Why don't we talk about the plan on Friday?"
+                      },
+                      {
+                        "label": "B",
+                        "text": "Don't worry about it this time."
+                      },
+                      {
+                        "label": "C",
+                        "text": "That's OK, I'm late too."
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 7",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Will you organise tomorrow's meeting?"
+                      },
+                      {
+                        "label": "B",
+                        "text": "That's fine, if you don't mind."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Would you like me to prepare the room?"
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Sentence 8",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "That would really help."
+                      },
+                      {
+                        "label": "B",
+                        "text": "There's just one more thing."
+                      },
+                      {
+                        "label": "C",
+                        "text": "Of course, I can do that for you."
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 220.2,
+              "checkEnd": 224.9
+            }
+          },
+          {
+            "title": "Central Museum",
+            "instruction": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write **ONE WORD and / or A NUMBER** for each answer.",
+            "text": "# CENTRAL MUSEUM\n\n- The museum gardens were first created in the year [[1921]].\n- There are exhibitions of English furniture and [[Japanese]] art.\n- In the museum shop, visitors can buy [[gifts]], cards and books.\n- Cars can be parked at the [[hotel]] near the museum.\n- Regular buses to the museum leave from both the city centre and the railway [[station]].\n- Call 451858 to find out more about [[group]] visits or room hire.",
+            "blocks": [],
+            "timing": {
+              "start": 224.9,
+              "end": 559.2,
+              "checkEnd": 562.8
+            }
+          },
+          {
+            "title": "Being given advice",
+            "instruction": "You will hear people talking about being given advice. For each speaker (15–18), choose from the list (**A–F**) what the speaker was advised to do. There are **TWO EXTRA** options you do not need to use.",
+            "options": [
+              {
+                "label": "A",
+                "text": "make an apology"
+              },
+              {
+                "label": "B",
+                "text": "accept an offer"
+              },
+              {
+                "label": "C",
+                "text": "issue an invitation"
+              },
+              {
+                "label": "D",
+                "text": "change a plan"
+              },
+              {
+                "label": "E",
+                "text": "consult an expert"
+              },
+              {
+                "label": "F",
+                "text": "admit to a mistake"
+              }
+            ],
+            "options_title": "Advice",
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Speaker 1",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 2",
+                    "answer": "B"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 3",
+                    "answer": "F"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Speaker 4",
+                    "answer": "C"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 562.8,
+              "end": 909.7,
+              "checkEnd": 911.6
+            }
+          },
+          {
+            "title": "College map",
+            "instruction": "You will hear someone giving a talk. Label the places (19–23) on the map (**A–K**). There are extra options you do not need to use.",
+            "image": "marathon-d33-map.jpg",
+            "options": [
+              {
+                "label": "A",
+                "text": ""
+              },
+              {
+                "label": "B",
+                "text": ""
+              },
+              {
+                "label": "C",
+                "text": ""
+              },
+              {
+                "label": "D",
+                "text": ""
+              },
+              {
+                "label": "E",
+                "text": ""
+              },
+              {
+                "label": "F",
+                "text": ""
+              },
+              {
+                "label": "G",
+                "text": ""
+              },
+              {
+                "label": "H",
+                "text": ""
+              },
+              {
+                "label": "I",
+                "text": ""
+              },
+              {
+                "label": "J",
+                "text": ""
+              },
+              {
+                "label": "K",
+                "text": ""
+              }
+            ],
+            "blocks": [
+              {
+                "instruction": "",
+                "questions": [
+                  {
+                    "type": "match",
+                    "text": "Administration office",
+                    "answer": "D"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Cafe",
+                    "answer": "E"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Student common room",
+                    "answer": "K"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Lockers",
+                    "answer": "C"
+                  },
+                  {
+                    "type": "match",
+                    "text": "Library",
+                    "answer": "B"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 911.6,
+              "end": 1158.8,
+              "checkEnd": 1163.56
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "9035cfa8-ad12-5594-9983-825adaafcb9a",
+      "section": "reading",
+      "format": "multilevel",
+      "title": "Marathon · Reading Part 4–5 (Day 34)",
+      "duration_min": 30,
+      "play_once": false,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "reading",
+          "n": "d34p45"
+        },
+        "qstart": 21,
+        "parts": [
+          {
+            "title": "Maori Traditional Medicine",
+            "text": "The Maori are the indigenous people of the islands of New Zealand. Their traditional medicine, which is believed to date back as far as the 13th century, was a system of healing that was passed down through the generations orally. It comprised diverse practices and placed an emphasis on the spiritual dimension of health. Its practice included remedies made from herbs, and physical therapies such as massage to relieve discomfort in the muscles and bones.\n\nMaori systems for treating illness were well developed before Europeans arrived in New Zealand in the late 1700s: they had quite detailed knowledge of anatomy and recognition of the healing properties of various plants. When Europeans first visited New Zealand, the average age of death for Maori adults was around 30. However, apart from this, the people were fit and healthy, and troubled by few diseases.\n\nIllness was often seen as spiritually based. Maori saw themselves as guardians of the earth, and the focus of their existence was to remain at one with the natural and supernatural world. Rather than a medical problem, sickness was often viewed as a symptom of disharmony with nature.\n\nIn Maori culture, illnesses were divided into diseases of the gods (mate atua) and physical diseases (mate tangata). Diseases sent by the gods were often attributed to attacks by evil spirits because the person had broken a religious rule. For instance, for Maori, Places where people had died, or places where their ancestors were buried were sacred, so if someone took food from a river where someone had died, or took a stick from a tree that had held their ancestor's bones and placed it on a cooking fire, it was believed that the gods could punish them for their disrespectful acts by making them sick.\n\nMore than 200 plants were used medicinally by Maori. The leaves of the flax plant were used to treat skin infections and food poisoning, and the hard part of the leaf was also used as a splint or brace for broken bones and injured backs. Flax fibres were used along with a sharpened stick to sew up bad cuts. The bark and leaves of the pepper tree were used to heal cuts, wounds and stomach pain. People who had toothache were instructed to chew the leaves of this same tree, and this was found to be of considerable benefit. The pepper tree was also used in vapour baths to treat people with painful joints.\n\nColonization by Europeans in the 1800s had a significant effect on traditional Maori healing. Europeans brought many new diseases with them which Maori healers had limited ability to combat. Though Western medicine was also relatively ineffectual at the time, this failure still strongly affected Maori confidence in their healers. Some Western missionaries attributed the spread of disease to the fact the Maori did not believe in Christianity, and as Maori healers appeared powerless, many Maori accepted this explanation and turned to Christianity. Over time the schools of higher learning which had trained healers started to close and the tradition of the Maori healer declined.\n\nFrom the late 20th century, there was renewed Maori interest in their traditional medicine. This was due to several factors. There was a resurgence of all aspects of Maori culture in New Zealand. Furthermore, people started to be less trusting of Western medicine statistics from the 1970s came out revealing that Maori health continued to be poorer than that of other New Zealanders. There were also problems with access to health care for Maori. Additionally, there was and still today a perceived lack of a spiritual dimension in Western health services.\n\nAlthough Maori today largely accepted Western concepts of health and illness, and use the mainstream health system, there is significant demand for traditional medicine. This is true for unusual illnesses, or those that fail to respond to standard medical treatment, but also for common ailments such as the cold and influenza.",
+            "blocks": [
+              {
+                "instruction": "Questions 21–24. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Before Europeans came to Maori, native people had …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "no ideas about treatment of any disease"
+                      },
+                      {
+                        "label": "B",
+                        "text": "basic information about certain drugs' magical features"
+                      },
+                      {
+                        "label": "C",
+                        "text": "adequate knowledge about curing features of different plants."
+                      },
+                      {
+                        "label": "D",
+                        "text": "written forms of some drugs' healing properties"
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "According to Maori culture, diseases are …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "separated into two different parts"
+                      },
+                      {
+                        "label": "B",
+                        "text": "cured by animal oil."
+                      },
+                      {
+                        "label": "C",
+                        "text": "diagnosed by special doctors"
+                      },
+                      {
+                        "label": "D",
+                        "text": "sent by only God"
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "In Maori medicine, people with teeth problems are cured by …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "flax plant"
+                      },
+                      {
+                        "label": "B",
+                        "text": "pepper tree"
+                      },
+                      {
+                        "label": "C",
+                        "text": "vapour bath"
+                      },
+                      {
+                        "label": "D",
+                        "text": "leaves of the flax"
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "In the 1800s, what changed with Maori people after the Europeans arrival?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "the language that they used"
+                      },
+                      {
+                        "label": "B",
+                        "text": "the place where they lived"
+                      },
+                      {
+                        "label": "C",
+                        "text": "the religion that they follow"
+                      },
+                      {
+                        "label": "D",
+                        "text": "the way they used to cure"
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 25–29. Do the statements agree with the information in the text? Choose **True, False or Not Given** (Not Given = \"No information\").",
+                "questions": [
+                  {
+                    "type": "tfng",
+                    "text": "Early Maori healers learned their skills through studying written texts.",
+                    "answer": "False"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "The first Europeans in New Zealand were surprised by how long the Maori lived.",
+                    "answer": "Not Given"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Diseases of the gods were believed to be more serious than physical diseases.",
+                    "answer": "Not Given"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "The leaves of the pepper tree were used to treat toothache.",
+                    "answer": "True"
+                  },
+                  {
+                    "type": "tfng",
+                    "text": "Western religion was one reason why traditional Maori medicine became less popular.",
+                    "answer": "True"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Multitasking",
+            "text": "Do you read while listening to music? Do you like to watch TV while finishing your homework? People who have these kinds of habits are called multi-taskers.\n\nMultitasks are able to complete two tasks at the same time by dividing their focus. However, Thomas Lehman, a researcher in Psychology, believes people never really do multiple things simultaneously. Maybe a person is reading while listening to music, but in reality, the brain can only focus on one task. Reading the words in a book will cause you to ignore some of the words of the music. When people think they are accomplishing two different tasks efficiently, what they are really doing is dividing their focus. While listening to music, people become less able to focus on their surroundings. For example, we all have experience of times when we talk with friends and they are not responding properly. Maybe they are listening to someone else talk, or maybe they are reading a text on their smart phone and don't hear what you are saying. Lehman called this phenomenon “email voice\"\n\nThe world has been changed by computers and its spin offs like smart-phones or cell phones. Now that most individuals have a personal device, like a smart-phone or a laptop, they are frequently reading, watching or listening to virtual information. This raises the occurrence of multitasking in our day to day life. Now when you work, you work with your typewriter, your cell phone, and some colleagues who may drop by at any time to speak with you. In professional meetings, when one normally focuses and listens to one another, people are more likely to have a cell phone in their lap, reading or communicating silently with more people than ever, liven inventions such as the cordless phone has increased multitasking. In the old days, a traditional wall phone would ring, and then the housewife would have to stop her activities to answer it. When it rang, the housewife will sit down with her legs up. and chat, with no laundry or sweeping or answering the door. In the modern era, our technology is convenient enough to not interrupt our daily tasks.\n\nEarl Miller, an expert at the Massachusetts Institute of Technology, studied the prefrontal cortex, which controls the brain while a person is multitasking. According to his studies, the size of this cortex varies between species, He found that for humans, the size of this part constitutes one third of the brain, while it is only 4 to 5 percent in dogs, and about 15% in monkeys. Given that this cortex is larger on a human, it allows a human to be more flexible and accurate in his or her multitasking. However, Miller wanted to look further into whether the cortex was truly processing information about two different tasks simultaneously. He designed an experiment where he presents visual stimulants to his subjects in a wax that mimics multi-tasking. Miller then attached sensors to the patients \" heads to pick up the electric patterns of the brain. This sensor would show if\" the brain particles, called neurons, were truly processing two different tasks. What he found is that the brain neurons only lit up in singular areas one at a time, and never simultaneously.\n\nDavis Meyer, a professor of University of Michigan, studied the young adults in a similar experiment. He instructed them to simultaneously do math problems and classify simple words into different categories. For this experiment. Meyer found that when you think you are doing several jobs at the same time, you are actually switching between jobs. Even though the people tried to do the tasks at the same time, and both tasks were eventually accomplished, overall, the task look more time than if the person focused on a single task one at a time.",
+            "blocks": [
+              {
+                "instruction": "Questions 30–33. Complete the sentences. Write **NO MORE THAN TWO WORDS** from the passage for each answer.",
+                "questions": [
+                  {
+                    "type": "fill",
+                    "text": "A term used to refer to a situation when you are reading a text and cannot focus on your surroundings is ___.",
+                    "answer": "email voice"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "With conventional wall phones ___ had to stop all the chores in order to answer the phone.",
+                    "answer": "the housewife/housewife"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "The ___ part of the brain controls multitasking.",
+                    "answer": "prefrontal cortex"
+                  },
+                  {
+                    "type": "fill",
+                    "text": "While carrying out an experiment Earl set up ___ in the human brain to see how the brain works in multitasking.",
+                    "answer": "sensors"
+                  }
+                ]
+              },
+              {
+                "instruction": "Questions 34–35. Choose the correct answer **A, B, C or D**.",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "If people read a book and listen to music at the same time, their brain …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "can process both information adequately"
+                      },
+                      {
+                        "label": "B",
+                        "text": "can solely focus on one activity, not both"
+                      },
+                      {
+                        "label": "C",
+                        "text": "can stop working properly"
+                      },
+                      {
+                        "label": "D",
+                        "text": "can understand nothing about both"
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "According to the passage, what would be a fitting title for this?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "Experiments about 'email voice'"
+                      },
+                      {
+                        "label": "B",
+                        "text": "The detailed explanation about how our brain works"
+                      },
+                      {
+                        "label": "C",
+                        "text": "Experiments about how multitasking works"
+                      },
+                      {
+                        "label": "D",
+                        "text": "A failed experiment about multitasking"
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "glossary": {
+          "virtual": "virtual, onlayn",
+          "criminals": "jinoyatchilar",
+          "addicted": "qaram, bog'langan",
+          "symptoms": "alomatlar",
+          "capsule": "kapsula",
+          "overlooking": "...ga qarab turgan",
+          "antiques": "antiqa buyumlar",
+          "banquets": "ziyofatlar",
+          "amenities": "qulayliklar",
+          "honeymoon": "asal oyi",
+          "adrenalin": "adrenalin",
+          "cortisol": "kortizol",
+          "chronic": "surunkali",
+          "hippocampus": "gippokamp",
+          "amygdala": "amigdala",
+          "prefrontal cortex": "peshona oldi po'stlog'i",
+          "neurons": "neyronlar",
+          "stem cells": "ildiz hujayralar",
+          "endorphins": "endorfinlar",
+          "indigenous": "mahalliy aholi",
+          "passed down": "avloddan avlodga o'tgan",
+          "remedies": "davolash vositalari",
+          "flax": "zig'ir",
+          "splint": "shina",
+          "colonization": "mustamlakachilik",
+          "ineffectual": "samarasiz",
+          "resurgence": "qayta jonlanish",
+          "ailments": "kasalliklar",
+          "multitasking": "bir vaqtda bir necha ish qilish",
+          "simultaneously": "bir vaqtning o'zida",
+          "stimuli": "ogohlantiruvchilar",
+          "sensors": "sensorlar",
+          "cortex": "po'stloq"
+        },
+        "marks": []
+      }
+    },
+    {
+      "id": "13068331-afd4-5a45-818d-5cc48393307f",
+      "section": "listening",
+      "format": "multilevel",
+      "title": "Marathon · Listening Part 5–6 (Day 34)",
+      "duration_min": 17,
+      "play_once": true,
+      "published": true,
+      "data": {
+        "marathon": {
+          "kind": "listening",
+          "n": "d34"
+        },
+        "audio_url": "marathon-d34-listening.mp3",
+        "analysis": {
+          "video": "",
+          "words": []
+        },
+        "parts": [
+          {
+            "title": "Three extracts",
+            "instruction": "You will hear three extracts. Choose the correct answer (**A, B or C**) for each question (24–29). There are two questions for each extract.",
+            "blocks": [
+              {
+                "instruction": "Extract One",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Why did Karen want to go riding with Annie?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "to improve her daughter's riding skills"
+                      },
+                      {
+                        "label": "B",
+                        "text": "to strengthen her relationship with her daughter"
+                      },
+                      {
+                        "label": "C",
+                        "text": "to spend time with her friend who is a riding instructor"
+                      }
+                    ],
+                    "answer": "B"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "How did Karen feel when she rode her horse?",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "inadequate compared to the other riders"
+                      },
+                      {
+                        "label": "B",
+                        "text": "relieved that it had gone better than she'd expected"
+                      },
+                      {
+                        "label": "C",
+                        "text": "concerned about accidents"
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Two",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "Bob goes to the gym because …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "he isn't disciplined enough to go running."
+                      },
+                      {
+                        "label": "B",
+                        "text": "he enjoys the social aspect of it."
+                      },
+                      {
+                        "label": "C",
+                        "text": "he is trying to lose weight for a particular event."
+                      }
+                    ],
+                    "answer": "A"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Bob believes that New Year's Resolutions …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "can never have a worthwhile effect on people."
+                      },
+                      {
+                        "label": "B",
+                        "text": "do more harm than good."
+                      },
+                      {
+                        "label": "C",
+                        "text": "can inspire people to make a change."
+                      }
+                    ],
+                    "answer": "C"
+                  }
+                ]
+              },
+              {
+                "instruction": "Extract Three",
+                "questions": [
+                  {
+                    "type": "mcq",
+                    "text": "George decided to go ice skating …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "because he'd always wanted to try it."
+                      },
+                      {
+                        "label": "B",
+                        "text": "because he'd bought his daughter a pair of ice skates."
+                      },
+                      {
+                        "label": "C",
+                        "text": "to find out if he was still good at it."
+                      }
+                    ],
+                    "answer": "C"
+                  },
+                  {
+                    "type": "mcq",
+                    "text": "Alison was surprised when she went line dancing because …",
+                    "options": [
+                      {
+                        "label": "A",
+                        "text": "it was a better workout than she had expected it to be."
+                      },
+                      {
+                        "label": "B",
+                        "text": "the music during her first lesson was very contemporary."
+                      },
+                      {
+                        "label": "C",
+                        "text": "most people were wearing strange clothes."
+                      }
+                    ],
+                    "answer": "A"
+                  }
+                ]
+              }
+            ],
+            "timing": {
+              "start": 0.0,
+              "end": 373.8,
+              "checkEnd": 378.1
+            }
+          },
+          {
+            "title": "Book illustrator",
+            "instruction": "You will hear a lecture. For each question, fill in the missing information in the numbered space. Write **ONE WORD** for each answer.",
+            "text": "# BOOK ILLUSTRATOR\n\n- Colin finds that what particularly holds his attention is the [[details]] in book illustrations.\n- He advises would-be artists to recognise the importance of continual [[corrections]] when they are practising drawing an image.\n- He finds it hard to capture what he refers to as the [[essence]] of a story when he's illustrating it.\n- He says that children can be more [[observant]] than adults when looking at images.\n- He believes drawings of [[animals]] in illustrations are readily understood by everyone.\n- He gives the example of [[dragons]] as creatures that are easily placed in any of his pictures.\n\nHe stresses the necessity of developing what he terms visual literacy in today's world. He thinks the quality of self-belief is the most important one for illustrators.",
+            "blocks": [],
+            "timing": {
+              "start": 378.1,
+              "end": 836.6,
+              "checkEnd": 847.1
+            }
+          }
+        ],
+        "qstart": 24
+      }
     }
   ]
 }

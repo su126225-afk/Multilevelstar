@@ -1673,6 +1673,102 @@
           "images": []
         }
       ]
+    },
+    {
+      "day": 33,
+      "title": "Internet, mehmonxonalar va stress",
+      "focus": "Mavzu: Internet, mehmonxona tanlash, stress; Listening: Central Museum, maslahat, kollej xaritasi; Writing: Task 1.1 va 1.2 (telefon qoidasi)",
+      "tasks": [
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Reading · Part 1–3 (1–20)",
+          "minutes": 30,
+          "ref": "c856ee11-d36f-5d2f-bba5-6b65b3095452"
+        },
+        {
+          "id": "listening",
+          "type": "listening",
+          "title": "Listening · Part 1–4 (1–23)",
+          "minutes": 20,
+          "ref": "b0bb9a06-2ae3-5db9-b8f3-b8b7c39cf234"
+        },
+        {
+          "id": "writing",
+          "type": "writing",
+          "title": "Writing · Task 1.1 (do'stga xat, ~50 so'z)",
+          "minutes": 10,
+          "ref": "6c118e73-172a-580e-b29f-19553662d000"
+        },
+        {
+          "id": "writing2",
+          "type": "writing",
+          "title": "Writing · Task 1.2 (rasmiy xat, AI tekshiradi)",
+          "minutes": 20,
+          "ref": "bf5b6846-0e8c-5c5f-9f57-a90d07754e07"
+        },
+        {
+          "id": "speaking",
+          "type": "speaking",
+          "title": "Speaking · Part 1.1 (savollar)",
+          "minutes": 4,
+          "note": "Har bir savolga 30 soniya. Tayyorgarliksiz.",
+          "questions": [
+            "Part 1.1 — How much time do you spend on the Internet every day?",
+            "Part 1.1 — Do you use your phone during lessons or while studying? Why?",
+            "Part 1.1 — What kind of hotel do you prefer when you travel?",
+            "Part 1.1 — What do you do when you feel stressed?"
+          ],
+          "images": []
+        }
+      ]
+    },
+    {
+      "day": 34,
+      "title": "Maori tibbiyoti, multitasking va kitob rassomi",
+      "focus": "Mavzu: Maori an'anaviy tibbiyoti, multitasking; Listening: uch ekstrakt, kitob illyustratori; Writing: Task 2 (telefonlar va Internet)",
+      "tasks": [
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Reading · Part 4–5 (21–35)",
+          "minutes": 30,
+          "ref": "9035cfa8-ad12-5594-9983-825adaafcb9a"
+        },
+        {
+          "id": "listening",
+          "type": "listening",
+          "title": "Listening · Part 5–6 (24–35)",
+          "minutes": 17,
+          "ref": "13068331-afd4-5a45-818d-5cc48393307f"
+        },
+        {
+          "id": "writing",
+          "type": "writing",
+          "title": "Writing · Task 2 (esse, AI tekshiradi)",
+          "minutes": 35,
+          "ref": "54a63e15-3bee-58b3-b520-862864f546f9"
+        },
+        {
+          "id": "speaking2",
+          "type": "speaking",
+          "title": "Speaking · Part 2 + Part 3",
+          "minutes": 8,
+          "note": "Part 2: 1 daqiqa tayyorgarlik, 1–2 daqiqa gapiring (barcha savollarga bitta hikoyada). Part 3: «Mobile phones should be banned in schools.» — 1 daqiqa tayyorgarlik, 2 daqiqa: ikki tomonni muhokama qiling va fikringizni ayting.",
+          "questions": [
+            "Part 2 — Describe a time when you got good advice from someone.",
+            "Part 2 — Who gave you the advice, and what was it about?",
+            "Part 2 — Explain how the advice helped you.",
+            "Part 3 · FOR — Phones distract students and make it harder to concentrate.",
+            "Part 3 · FOR — Without phones, students talk to each other more.",
+            "Part 3 · FOR — Phones can be used for cheating in exams.",
+            "Part 3 · AGAINST — Students need phones to contact their family in an emergency.",
+            "Part 3 · AGAINST — Phones are useful learning tools: dictionaries, research, apps.",
+            "Part 3 · AGAINST — Students should learn self-control rather than be forbidden."
+          ],
+          "images": []
+        }
+      ]
     }
   ],
   "writing": [
@@ -1955,6 +2051,30 @@
       "min_words": 180,
       "max_words": 0,
       "prompt": "Choose ONE of the two topics (Variant A or Variant B).\n\nVariant A\nSome people think advertising is useful because it informs people about products and pays for media, while others believe it makes people buy things they do not need.\nPost your response, discussing both views and giving reasons and examples.\n\nVariant B\nSome people believe that advertising aimed at children should be banned, while others think parents, not the law, should decide what children see.\nPost your response, discussing both views and giving reasons and examples.\n\nWrite 180–200 words."
+    },
+    {
+      "id": "6c118e73-172a-580e-b29f-19553662d000",
+      "kind": "multilevel",
+      "title": "Marathon D33 · Task 1.1 — Informal letter (phone rule)",
+      "min_words": 40,
+      "max_words": 0,
+      "prompt": "Dear Student,\n\nFrom the start of next term, students will not be allowed to carry mobile phones during lessons. Phones will be kept in a locker at the entrance and returned at the end of the day. The college has taken this decision because teachers report that students find it harder to concentrate and often check their phones while working.\n\nStudents who need to contact their family during the day may use the office telephone. Before the rule begins, we would like to hear what students think about it.\n\nYours faithfully,\nThe Principal\n\nWrite a letter to your friend, who studies at the same college, telling them about the new rule, giving your opinion, and suggesting what students could do about it.\n\nWrite 50–70 words."
+    },
+    {
+      "id": "bf5b6846-0e8c-5c5f-9f57-a90d07754e07",
+      "kind": "multilevel",
+      "title": "Marathon D33 · Task 1.2 — Formal letter (phone rule)",
+      "min_words": 120,
+      "max_words": 0,
+      "prompt": "Dear Student,\n\nFrom the start of next term, students will not be allowed to carry mobile phones during lessons. Phones will be kept in a locker at the entrance and returned at the end of the day. The college has taken this decision because teachers report that students find it harder to concentrate and often check their phones while working.\n\nStudents who need to contact their family during the day may use the office telephone. Before the rule begins, we would like to hear what students think about it.\n\nYours faithfully,\nThe Principal\n\nWrite a letter to the Principal expressing your views on the new rule and suggesting other ways the college could help students concentrate.\n\nWrite 120–150 words."
+    },
+    {
+      "id": "54a63e15-3bee-58b3-b520-862864f546f9",
+      "kind": "multilevel",
+      "title": "Marathon D34 · Task 2 — Phones and the Internet (discussion essay)",
+      "min_words": 180,
+      "max_words": 0,
+      "prompt": "Choose ONE of the two topics (Variant A or Variant B).\n\nVariant A\nSome people believe that mobile phones should be banned in schools and colleges, while others argue that students should learn to manage their own use of technology.\nPost your response, discussing both views and giving reasons and examples.\n\nVariant B\nSome people think that the Internet has made young people better at finding information, while others believe it has made them less able to concentrate on one task.\nPost your response, discussing both views and giving reasons and examples.\n\nWrite 180–200 words."
     }
   ]
 }
