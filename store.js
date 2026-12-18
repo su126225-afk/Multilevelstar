@@ -137,6 +137,16 @@ const local = {
   async marStatus(tok) { const st = this._mar(), r = this._acc(st, tok); if (r.error) return r; const s = ML.accStudent(st, r.a, ML.todayStr(), uid); const out = ML.statusCore(st, s, ML.todayStr()); LS.set('mar', st); return { ...out, expires: r.a.expires_on }; },
   async marComplete(tok, d, t, sc, tot) { const st = this._mar(), r = this._acc(st, tok); if (r.error) return { ok: false, reason: r.error }; const s = ML.accStudent(st, r.a, ML.todayStr(), uid); const out = ML.completeCore(st, s, d, t, sc, tot, ML.todayStr()); LS.set('mar', st); return out; },
   async marPublic() { return { promo: this._mar().settings.promo_on !== false }; },
+  async marCommentAdd(tok, d, body) {
+    const st = this._mar(), r = this._acc(st, tok); if (r.error) return { ok: false, reason: r.error };
+    const b = String(body || '').trim().slice(0, 1000); if (b.length < 3) return { ok: false, reason: 'short' };
+    st.comments ||= []; const since = Date.now() - 864e5;
+    if (st.comments.filter(c => c.account_id === r.a.id && Date.parse(c.created_at) > since).length >= 5) return { ok: false, reason: 'limit' };
+    st.comments.push({ id: uid(), account_id: r.a.id, student_name: r.a.student_name, group_code: r.a.group_code, day: d || null, body: b, created_at: new Date().toISOString() });
+    LS.set('mar', st); return { ok: true };
+  },
+  async marCommentMine(tok) { const st = this._mar(), r = this._acc(st, tok); if (r.error) return []; return (st.comments || []).filter(c => c.account_id === r.a.id).reverse(); },
+  async marCommentDelete(id) { const st = this._mar(); st.comments = (st.comments || []).filter(c => c.id !== id); LS.set('mar', st); },
   async marAdminLoad() { const st = this._mar(); return { ...st, accounts: st.accounts.map(({ password, ...a }) => a) }; },
   async marAccCreate(n, g, days) {
     const st = this._mar(), base = (String(n).trim().split(/\s+/)[0] || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 10) || 'student';
@@ -259,12 +269,16 @@ async function makeCloud() {
     async marStatus(tok) { return ok(sb.rpc('mar_status_t', { tok })); },
     async marComplete(tok, d, t, sc, tot) { return ok(sb.rpc('mar_complete_t', { tok, d, t, sc, tot })); },
     async marPublic() { return ok(sb.rpc('mar_public')); },
+    async marCommentAdd(tok, d, body) { return ok(sb.rpc('mar_comment_add', { tok, d: d || null, body })); },
+    async marCommentMine(tok) { return ok(sb.rpc('mar_comment_mine', { tok })); },
+    async marCommentDelete(id) { await ok(sb.from('mar_comments').delete().eq('id', id)); },
     async marAdminLoad() {
-      const [settings, days, students, progress, accounts] = await Promise.all([
+      const [settings, days, students, progress, accounts, comments] = await Promise.all([
         ok(sb.from('mar_settings').select('*').eq('id', 1).maybeSingle()), ok(sb.from('mar_days').select('*')),
         ok(sb.from('mar_students').select('*').order('created_at')), ok(sb.from('mar_progress').select('*').limit(20000)),
-        ok(sb.from('mar_accounts').select('id,login,student_name,group_code,expires_on,active,created_at,last_login').order('created_at', { ascending: false }))]);
-      return { settings: settings || { miss_limit: 2, window_days: 10, promo_on: true }, days: Object.fromEntries((days || []).map(x => [x.day, x.tasks])), students: students || [], progress: progress || [], accounts: accounts || [] };
+        ok(sb.from('mar_accounts').select('id,login,student_name,group_code,expires_on,active,created_at,last_login').order('created_at', { ascending: false })),
+        ok(sb.from('mar_comments').select('*').order('created_at', { ascending: false }).limit(500)).catch(() => null)]);
+      return { comments: comments || [], commentsMissing: comments === null, settings: settings || { miss_limit: 2, window_days: 10, promo_on: true }, days: Object.fromEntries((days || []).map(x => [x.day, x.tasks])), students: students || [], progress: progress || [], accounts: accounts || [] };
     },
     async marAccCreate(n, g, days) { return ok(sb.rpc('mar_admin_create', { n, g, days })); },
     async marAccReset(id) { return ok(sb.rpc('mar_admin_reset', { aid: id })); },

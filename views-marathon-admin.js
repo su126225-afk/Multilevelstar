@@ -37,6 +37,10 @@ export async function marathonTab(body) {
         <button class="btn sm" data-act="marSettings">Saqlash</button></div>
       <label class="row mt" style="gap:10px;align-items:center"><input type="checkbox" data-act="marPromo" ${st.settings.promo_on !== false ? 'checked' : ''}> <span>Saytga kirganda marafon reklamasi (pop-up) chiqsin <small class="muted">— qabul yopilgach o'chiring</small></span></label></div>
 
+    <div class="panel mt"><div class="row between wrapx"><b>4. Izohlar (${(st.comments || []).length})</b><small class="muted">O'quvchilar marafon haqida yozgan fikrlari — faqat siz ko'rasiz</small></div>
+      ${st.commentsMissing ? `<div class="muted mt">Izohlar jadvali hali yaratilmagan: Supabase → SQL Editor da <b>marathon-comments.sql</b> ni ishga tushiring.</div>`
+        : (st.comments || []).length ? `<div class="mt" style="display:grid;gap:8px;max-height:420px;overflow:auto">${(st.comments || []).map(c => `<div class="panel" style="padding:10px 12px"><div class="row between wrapx" style="gap:8px"><span><b>${esc(c.student_name)}</b> <small class="muted">${esc(c.group_code || '')}${c.day ? ' · ' + c.day + '-kun' : ''} · ${esc(String(c.created_at || '').slice(0, 16).replace('T', ' '))}</small></span><button class="btn sm danger" data-act="marCommentDel" data-id="${c.id}" title="O'chirish">${icon('trash', 14)}</button></div><div style="white-space:pre-wrap;margin-top:4px">${esc(c.body)}</div></div>`).join('')}</div>` : '<div class="muted mt">Hozircha izoh yo\'q.</div>'}</div>
+
     <h2 class="ptitle mt2" style="font-size:22px">O'quvchilar: ${accs.length} ta login · ${active} ta faol</h2>
     ${accs.length ? `<div class="tablewrap mt"><table><thead><tr><th>Login</th><th>Ism</th><th>Guruh</th><th>Muddat</th><th>Ochiq kun</th><th>Bajarilgan</th><th>Holat</th><th class="r"></th></tr></thead><tbody>
     ${accs.map(a => {
@@ -191,6 +195,11 @@ actions.marCheck = async el => {
       : `<p>✓ ${rows.length} kunning hammasi joyida: testlar ham faylda, ham bazada bor, kunlar ro'yxati mos.</p>`}
     <button class="btn primary" data-act="closeModal">OK</button>`, true);
   el.disabled = false; el.textContent = 'Tekshirish';
+};
+actions.marCommentDel = async el => {
+  if (!(await confirmBox("Izohni o'chirish", "Bu izoh butunlay o'chadi.", "O'chirish", true))) return;
+  try { await store.marCommentDelete(el.dataset.id); toast("O'chirildi", 'ok'); } catch (e) { toast(e.message, 'bad'); }
+  refresh();
 };
 actions.marSettings = async () => {
   const w = Number($('#marWin').value), l = Number($('#marLim').value);

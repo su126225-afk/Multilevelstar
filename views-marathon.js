@@ -86,8 +86,40 @@ export async function marathonHome(root) {
     <div class="panel mt"><div class="row between"><b>Qoidalar</b></div><ul style="margin:8px 0 0;padding-left:20px;line-height:1.7"><li>Har kuni kamida bitta vazifa bajarilgan bo'lishi kerak.</li><li>Oxirgi ${s.window_days} kun ichida <b>${s.miss_limit} kun</b> dars qilmasangiz — tizim qulflanadi (ustoz ochadi).</li><li>Kunning barcha vazifalari tugagach, keyingi kun ochiladi.</li></ul></div>
     <div class="mgrid mt">${tiles}</div>
     ${cur <= TOTAL_DAYS && has(cur) ? `<div class="ctas mt2"><a class="btn primary lg" href="#/marathon/${cur}">${icon('play', 18)} ${cur}-kunni davom ettirish</a></div>` : ''}
+    ${commentBox(null)}
   </div>`;
+  loadMyComments();
 }
+
+// ═════════════ izohlar: o'quvchi yozadi, faqat ustoz ko'radi ═════════════
+const commentBox = day => `<div class="panel mt2" id="mcBox" data-day="${day ?? ''}"><b>💬 Marafon haqida izoh</b>
+  <p class="muted" style="margin:4px 0 8px">Marafon, vazifalar yoki sayt haqida fikr, taklif yoki muammoingizni yozing. Izohni faqat ustoz ko'radi.</p>
+  <textarea class="inp" id="mcText" rows="3" maxlength="1000" placeholder="Izohingiz…" style="width:100%"></textarea>
+  <div class="row between wrapx mt" style="gap:10px"><small class="muted" id="mcCount">0 / 1000</small><button class="btn primary" id="mcBtn" data-act="marComment">${icon('send', 15)} Yuborish</button></div>
+  <div id="mcList" class="mt"></div></div>`;
+const fmtDT = s => { try { const d = new Date(s); return d.toLocaleDateString('uz-UZ', { day: '2-digit', month: '2-digit' }) + ' ' + d.toLocaleTimeString('uz-UZ', { hour: '2-digit', minute: '2-digit' }); } catch { return ''; } };
+async function loadMyComments() {
+  const box = $('#mcList'); if (!box) return;
+  const a = getAcc(); if (!a?.token) return;
+  try {
+    const list = await store.marCommentMine(a.token);
+    if (!Array.isArray(list) || !list.length) { box.innerHTML = ''; return; }
+    box.innerHTML = `<small class="muted">Sizning izohlaringiz:</small>${list.slice(0, 10).map(c => `<div class="panel" style="margin-top:6px;padding:10px 12px"><small class="muted">${fmtDT(c.created_at)}${c.day ? ' · ' + c.day + '-kun' : ''}</small><div style="white-space:pre-wrap">${esc(c.body)}</div></div>`).join('')}`;
+  } catch { /* jadval hali yaratilmagan bo'lishi mumkin */ }
+}
+document.addEventListener('input', e => { if (e.target?.id === 'mcText') { const c = $('#mcCount'); if (c) c.textContent = e.target.value.length + ' / 1000'; } });
+actions.marComment = async el => {
+  const a = getAcc(); if (!a?.token) return toast('Marafonga qayta kiring', 'bad');
+  const t = $('#mcText'), body = t.value.trim(), day = Number($('#mcBox')?.dataset.day) || null;
+  if (body.length < 3) return toast('Izoh juda qisqa', 'bad');
+  el.disabled = true;
+  try {
+    const r = await store.marCommentAdd(a.token, day, body);
+    if (r?.ok) { t.value = ''; const c = $('#mcCount'); if (c) c.textContent = '0 / 1000'; toast('Izoh yuborildi — rahmat!', 'ok'); loadMyComments(); }
+    else toast(r?.reason === 'limit' ? "Bir kunda 5 tadan ko'p izoh yozib bo'lmaydi" : r?.reason === 'short' ? 'Izoh juda qisqa' : reasonText(r), 'bad');
+  } catch (e) { toast("Yuborilmadi: " + e.message + " (ustozga ayting)", 'bad'); }
+  el.disabled = false;
+};
 
 // ═════════════ kun sahifasi ═════════════
 function dayDef(C, d) { return (C.days || []).find(x => x.day === d); }
@@ -116,7 +148,9 @@ export async function marathonDay(root, dStr) {
         <button class="btn sm ${t === nextUndone ? 'primary' : ''}" data-act="marOpen" data-day="${d}" data-task="${esc(t.id)}">${done ? 'Qayta' : 'Boshlash'}</button></div>`;
     }).join('')}</div>
     ${ds.done ? `<div class="panel mt2 center"><h2>🎉 ${d}-kun tugadi!</h2><p class="muted">${d < TOTAL_DAYS && (s.days[d + 1] || []).length ? 'Keyingi kun ochildi.' : 'Keyingi kun kontenti tez orada qo\'shiladi.'}</p>${d < TOTAL_DAYS && (s.days[d + 1] || []).length ? `<a class="btn primary" href="#/marathon/${d + 1}">${d + 1}-kunga o'tish ${icon('arrow', 14)}</a>` : ''}</div>` : ''}
+    ${commentBox(d)}
   </div>`;
+  loadMyComments();
 }
 
 actions.marOpen = async el => {
